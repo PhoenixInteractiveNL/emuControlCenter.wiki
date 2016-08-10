@@ -43,3 +43,6 @@
 
 [ECC Tool Variables](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecctoolvariables)
 
+***
+### Changelogs Tool/Script (DISCONTINUED)
+[ECC Startup](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccstartup)
