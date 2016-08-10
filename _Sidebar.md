@@ -12,3 +12,7 @@
 ***
 ### Tool/Script Changelogs
 [ECC Startup](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccstartup)
+[ECC Update](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccupdate)
+[ECC eccScriptSystem](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccscriptsystem)
+[ECC DATFile Updater (DFU)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-datfileupdater)
+[ECC GtkThemeSelect (GTKTS)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-gtkthemeselect)
