@@ -20,3 +20,17 @@
 [ECC DATFile Updater (DFU)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-datfileupdater)
 
 [ECC GtkThemeSelect (GTKTS)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-gtkthemeselect)
+
+[ECC ImagePackCenter (IPC)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-imagepackcenter)
+
+[ECC eccDiagnostics](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccdiagnostics)
+
+[ECC 3D Gallery](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-3dgallery)
+
+[ECC ICC ImageInject](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-iccimageinject)
+
+[ECC Kameleon Code System](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-kameleoncodesystem)
+
+[ECC eccCreateStartmenuShortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecccreatestartmenushortcuts)
+
+[ECC eccThirdPartyConfig](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthirdpartyconfig)
