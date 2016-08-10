@@ -45,4 +45,10 @@
 
 ***
 ### Changelogs Tool/Script (DISCONTINUED)
-[ECC Startup](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccstartup)
+[eccLive!](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecclive)
+
+[eccLive! upd](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccliveupd)
+
+[ECC Bugreport](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccbugreport)
+
+[ECC Theme select](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthemeselect)
