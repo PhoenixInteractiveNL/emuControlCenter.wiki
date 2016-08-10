@@ -1,4 +1,4 @@
-### Changelogs
+### Changelogs ECC
 [Changelogs 2006](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
 [Changelogs 2007](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2007)
 [Changelogs 2008](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2008)
@@ -10,7 +10,7 @@
 [Changelogs 2014](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2014)
 [Changelogs 2016](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2016)
 ***
-### Tool/Script Changelogs
+### Changelogs Tool/Script
 [ECC Startup](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccstartup)
 [ECC Update](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccupdate)
 [ECC eccScriptSystem](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccscriptsystem)
