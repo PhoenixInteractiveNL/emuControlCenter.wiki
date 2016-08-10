@@ -34,3 +34,12 @@
 [ECC eccCreateStartmenuShortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecccreatestartmenushortcuts)
 
 [ECC eccThirdPartyConfig](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthirdpartyconfig)
+
+[ECC eccVideoPlayer](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccvideoplayer)
+
+[ECC emuMoviesDownloader (EMD)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-emumoviesdownloader)
+
+[ECC MobyGames Importer (MGI)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-mobygamesimporter)
+
+[ECC Tool Variables](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecctoolvariables)
+
