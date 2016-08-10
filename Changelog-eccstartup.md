@@ -1,5 +1,3 @@
-ECC Startup
-
 Version 3.0.0.0 (2014.08.10)
 - Made opensource witch can be manually compiled to ecc.exe.
 - Added function to unzip ECC DAT files at first runtime, to prevent big DAT files hosted on Github.
