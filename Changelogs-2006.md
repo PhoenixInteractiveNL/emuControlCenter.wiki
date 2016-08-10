@@ -467,6 +467,7 @@ Version 0.5.865/0.5.866/0.5.877 (2006.09.10)
 
 
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_betatester.png)
+
 Version 0.5.085 (2006.08.24) RELEASE TO FIRST BETA-TESTER
 
 * Save last selected platform to history
