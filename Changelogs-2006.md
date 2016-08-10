@@ -49,7 +49,7 @@ Version 0.5.897 (2006.12.29)
 ** sega sc3000
 ** Splitted wonderswan to b/w and color platform
 
-https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_champagne.jpg
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_champagne.jpg)
 
 Version 0.5.896 (2006.12.29) PUBLIC RELEASE
 
