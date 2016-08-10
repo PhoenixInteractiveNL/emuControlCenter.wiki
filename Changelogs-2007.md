@@ -1400,5 +1400,3 @@ Version 0.5.9 (2007.01.01)
 ** Limit length of filename for non breaking divs.
 ** Update statistics (platfom, categories)
 Created with the Personal Edition of HelpNDoc: Easily create CHM Help documents
-
-Copyright ©2016 by Sebastiaan Ebeltjes. All Rights Reserved.
