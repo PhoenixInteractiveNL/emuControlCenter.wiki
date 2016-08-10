@@ -1,5 +1,7 @@
 Changelogs 2016
 
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_10thyear.jpg)
+
 Version 1.20 (2016.08.10) THE GITHUB RELEASE
 
 This GITHUB RELEASE means ECC is 'Jailbreaked' in some sort of kind to remove
