@@ -16,7 +16,7 @@
 [Programs used](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
 [Links and Partners](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/linksandpartners)
-
+***
 ### Changelogs ECC
 [Changelogs 2006](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
 [Changelogs 2007](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2007)
@@ -61,7 +61,6 @@
 [ECC MobyGames Importer (MGI)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-mobygamesimporter)
 
 [ECC Tool Variables](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecctoolvariables)
-
 ***
 ### Changelogs Tool/Script (DISCONTINUED)
 [eccLive!](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecclive)
