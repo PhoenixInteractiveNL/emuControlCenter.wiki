@@ -1,5 +1,5 @@
 ### emuControlCenter
-[1. About](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
+[1. About](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/about)
 
 [2. Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
 
