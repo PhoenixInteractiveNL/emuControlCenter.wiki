@@ -1,53 +1,73 @@
-Get the best multi-emulator frontend! - Manage roms for more than 190 gaming platforms with one tool!
+2. Keyboard shortcuts
+********************************************************************************
 
-Easy and intuitive!
-emuControlCenter is build for people who want to play games quick 'n' easy, without searching to much, ECC supports images and previews them directy in the 'Resultview'. Also there is a 'ImageCenter' build-in for a fullsize preview!
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_zip.png)
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_7zip.png)
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_rar.png)
+2.1 Gamelist shortcuts:
+--------------------------------------------------------------------------------
+Return, Start game
+Arrow Up, Select previous game
+Arrow Down, Select next game
+Arrow Left, Select previous page
+Arrow Right, Select next page
+ALT+Arrow Right, Select last page
+ALT+Arrow Left, Select first page
 
-ZIP, 7-ZIP & RAR support
-It's possible to load and parse roms even when they are archived with ZIP / 7-Zip / RAR. emuControlCenter can get the checksums directly without unpacking compressed files. It's also possible to parse one or more ROMs from a single ZIP / 7-ZIP / RAR-File!
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_nointro_small.png)
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_emumovies.png)
 
-Import & Export images directly from No-Intro / EmuMovies
-With the build-in ‘ImageControlCenter’ it is possible to import No-Intro (CRC32 based) & EmuMovies (NAME based) images into ECC, you can also export them to these format, it’s fully configurable!
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_mobygames_2013.png)
+2.2 Main window shortcuts:
+--------------------------------------------------------------------------------
+ALT+A, Add new roms
+ALT+ADD, Add new roms
+ALT+F5, Reparse selected Platform / All found
+ALT+B, Add rom as bookmark
+ALT+C, Open configuration
+ALT+E, Edit roms meta-informations
+ALT+F, Freeform search
+ALT+I, Show rom audit informations (multiroms)
+ALT+O, Optimize roms for selected platform
+ALT+R, Reparse folder of the selected rom
 
-Import ROM information directly form MobyGames
-Import ROM information like Developer, Publisher, Year, and Description directly from MobyGemes.com!
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_mplayer.png)
+DEL, remove Rom from database
+CTRL+DEL, remove Rom metadata
+ALT+DEL, remove Rom images
+SHIFT+DEL, remove Rom from harddisk
+SHIFT+CTRL+R Remove all roms for selected platform from database
 
-Play video files MP4/FLV using MPlayer
-With the build-in VideoPlayer (using MPlayer) it is possible to play a videofile of the ROM you have selected, you can download these video’s directly from EmuMovies with the build-in ‘EmuMoviesDownloader’!
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_romcenter.png)
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_mame.png)
 
-Advanced DATfile format
-The emuControlCenter datfiles are containing informations about languages, state of the rom, developer and more. This informations could easly transfered via ecc-datfiles, it’s possible to import CM MAME & RomCenter DAT files
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_gnome_art.png)
+2.3 View shortcuts:
+--------------------------------------------------------------------------------
+F1, Show gamelist in Detail mode
+F2, Show gamelist in List mode
+F3, Reload/Refresh Romlist
+F4, Select a random game
+F5, Reload list / images
+F6, Show games
+F7, Show bookmarks
+F8, Show history
+F9, Show/Hide search navigation panel
+F11, Show/Hide left platform navigation panel
+F12, Show/Hide right rom-info panel
 
-ECC & GTK-Theme support
-It's possible to costumize how your ECC looks!, you can also select a Gtk+ 2.0 theme to improve the look even further!
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_daemontools.png)
+CTRL+F, Toggles Fullscreen mode
 
-Daemon tools LITE support (in use with a script)
-It's possible to mount and unmout CD-Image files with Daemon tools LITE, using a script for the platform.
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_languages_globe.jpg)
+CTRL+F1, Show Roms you HAVE (all roms)
+CTRL+F2, Show Roms you DON'T HAVE
+CTRL+F3, Show Roms you HAVE and DON'T HAVE
+CTRL+F4, Show Roms with missing meta informations
+CTRL+F5, Show Roms with personal notes
+CTRL+F6, Show Roms that have been played
+CTRL+F7, Show Roms that have been most played
+CTRL+F8, Show Roms that have not been played yet
+CTRL+F9, Show bookmarked Roms
 
-Translatable
-ECC is translatable, so you can choose your desired language, is your language not yet supported?, please register to the forum we'll help you further!
-***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_update icon.png)
 
-Live! updates
-With eccUpdate you can update ECC directly to the most recent version, these updates include fixes/updates/additions.
+2.4 Confirm/Info dialogs shortcuts:
+--------------------------------------------------------------------------------
+Return Press default or selected button.
+Escape Cancel dialog.
+
+
+2.9 Legend:
+--------------------------------------------------------------------------------
+German keyboard key name translation:
+ADD = Einfg
+REM = Entf
+CTRL = Strg
