@@ -1,11 +1,11 @@
 ### emuControlCenter
-[1. About](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/about)
+[About](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/about)
 
-[2. Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
+[Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
 
-[3. Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
+[Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
-[4. Programs used](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
+[Programs used](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
 ### Changelogs ECC
 [Changelogs 2006](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
