@@ -1,4 +1,4 @@
-### emucontrolCenter
+### emuControlCenter
 [**Home**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
 
 [**Forum**](http://eccforum.phoenixinteractive.nl)
