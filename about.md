@@ -1,3 +1,4 @@
+# About
 Get the best multi-emulator frontend! - Manage roms for more than 190 gaming platforms with one tool!
 
 Easy and intuitive!
