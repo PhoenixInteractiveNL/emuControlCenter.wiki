@@ -1,7 +1,7 @@
 ### emuControlCenter
 [**HOME**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
 
-[**Forum**](https://eccforum.phoenixinteractive.nl)
+[**FORUM**](http://eccforum.phoenixinteractive.nl)
 
 [**Facebook**](https://www.facebook.com/pages/emuControlCenter/220064600528)
 
