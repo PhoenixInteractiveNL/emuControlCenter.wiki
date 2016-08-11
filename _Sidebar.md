@@ -9,6 +9,8 @@
 [**ECC DAT Files**](https://github.com/PhoenixInteractiveNL/ecc-datfiles)
 ***
 ### WIKI
+[**Screenshots**](https://github.com/PhoenixInteractiveNL/screenshots)
+
 [Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
 [Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
