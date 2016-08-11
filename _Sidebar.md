@@ -1,7 +1,8 @@
 ### emuControlCenter
 [HOME](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
 
-[DOWNLOAD](https://phoenixinteractivenl.github.io/emuControlCenter/)
+[DOWNLOAD](https://phoenixinteractivenl.github.io/emuControlCenter/)/
+[RELEASES](https://github.com/PhoenixInteractiveNL/emuControlCenter/releases)
 
 [Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
