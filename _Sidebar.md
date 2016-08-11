@@ -1,10 +1,10 @@
-### emuControlCenter
-[**HOME**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
+### EMUCONTROLCENTER
+[**Home**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
 
-[**FORUM**](http://eccforum.phoenixinteractive.nl)
-
-[**Facebook**](https://www.facebook.com/pages/emuControlCenter/220064600528)
-
+[**Forum**](http://eccforum.phoenixinteractive.nl)
+***
+## SOCIAL
+[**Facebook**](https://www.facebook.com/emuControlCenter/)
 ***
 ### DOWNLOADS
 [**Latest developement version**](https://phoenixinteractivenl.github.io/emuControlCenter/)
@@ -16,15 +16,15 @@
 ### WIKI
 [**Screenshots**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/screenshots)
 
-[Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
+[**Notes**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
-[Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
+[**Keyboard shortcuts**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
 
-[Live! updates](https://github.com/PhoenixInteractiveNL/ecc-updates)
+[**Live! updates**](https://github.com/PhoenixInteractiveNL/ecc-updates)
 
-[Programs used](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
+[**Programs used**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
-[Links and Partners](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/linksandpartners)
+[**Links and Partners**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/linksandpartners)
 ***
 ### Changelogs ECC
 [Changelogs 2016](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2016)
