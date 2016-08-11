@@ -1,13 +1,12 @@
 We have used a variety of freeware programs to make the ECC possible!, here is a small list:
 
-
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_php.png)
 
 PHP 5 (program language & engine)
 PHP is a widely-used general-purpose scripting language that is especially suited for Web development and can be embedded into HTML.
 http://www.php.net 
-
-
-
+***
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_gtk.png)
 
 PHP-GTK (program language extension for PHP) 
 PHP-GTK is an extension for the PHP programming language that implements language bindings for GTK+. It provides an object-oriented interface to GTK+ classes and functions and greatly simplifies writing client-side cross-platform GUI applications.
