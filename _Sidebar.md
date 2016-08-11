@@ -9,7 +9,7 @@
 [**ECC DAT Files**](https://github.com/PhoenixInteractiveNL/ecc-datfiles)
 ***
 ### WIKI
-[**Screenshots**](https://github.com/PhoenixInteractiveNL/screenshots)
+[**Screenshots**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/screenshots)
 
 [Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
