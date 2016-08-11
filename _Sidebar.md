@@ -1,3 +1,8 @@
+### emuControlCenter
+[1. About](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
+[2. Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
+[3. Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
+
 ### Changelogs ECC
 [Changelogs 2006](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
 [Changelogs 2007](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2007)
