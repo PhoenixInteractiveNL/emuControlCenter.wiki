@@ -1,9 +1,7 @@
 ### emuControlCenter
-[About](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/about)
+[Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
 [Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
-
-[Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
 [Programs used](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
