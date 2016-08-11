@@ -11,7 +11,7 @@ emuControlCenter is build for people who want to play games quick 'n' easy, with
 ZIP, 7-ZIP & RAR support
 It's possible to load and parse roms even when they are archived with ZIP / 7-Zip / RAR. emuControlCenter can get the checksums directly without unpacking compressed files. It's also possible to parse one or more ROMs from a single ZIP / 7-ZIP / RAR-File!
 ***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_nointro_small.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_nointro.png)
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_emumovies.png)
 
 Import & Export images directly from No-Intro / EmuMovies
