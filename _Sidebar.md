@@ -5,6 +5,8 @@
 
 [Programs used](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
+[Links and Partners](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Links and Partners)
+
 ### Changelogs ECC
 [Changelogs 2006](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
 [Changelogs 2007](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2007)
