@@ -1,6 +1,6 @@
-2. Keyboard shortcuts
+Keyboard shortcuts
 
-2.1 Gamelist shortcuts:
+Gamelist shortcuts:
 --------------------------------------------------------------------------------
 Return, Start game
 Arrow Up, Select previous game
@@ -11,7 +11,7 @@ ALT+Arrow Right, Select last page
 ALT+Arrow Left, Select first page
 
 
-2.2 Main window shortcuts:
+Main window shortcuts:
 --------------------------------------------------------------------------------
 ALT+A, Add new roms
 ALT+ADD, Add new roms
@@ -31,7 +31,7 @@ SHIFT+DEL, remove Rom from harddisk
 SHIFT+CTRL+R Remove all roms for selected platform from database
 
 
-2.3 View shortcuts:
+View shortcuts:
 --------------------------------------------------------------------------------
 F1, Show gamelist in Detail mode
 F2, Show gamelist in List mode
@@ -58,13 +58,13 @@ CTRL+F8, Show Roms that have not been played yet
 CTRL+F9, Show bookmarked Roms
 
 
-2.4 Confirm/Info dialogs shortcuts:
+Confirm/Info dialogs shortcuts:
 --------------------------------------------------------------------------------
 Return Press default or selected button.
 Escape Cancel dialog.
 
 
-2.9 Legend:
+Legend:
 --------------------------------------------------------------------------------
 German keyboard key name translation:
 ADD = Einfg
