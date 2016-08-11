@@ -1,19 +1,19 @@
-### EMUCONTROLCENTER
+### emucontrolCenter
 [**Home**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
 
 [**Forum**](http://eccforum.phoenixinteractive.nl)
 ***
-## SOCIAL
+## Social
 [**Facebook**](https://www.facebook.com/emuControlCenter/)
 ***
-### DOWNLOADS
+### Downloads
 [**Latest developement version**](https://phoenixinteractivenl.github.io/emuControlCenter/)
 
 [**Tagged releases**](https://github.com/PhoenixInteractiveNL/emuControlCenter/releases)
 
 [**ECC DAT Files**](https://github.com/PhoenixInteractiveNL/ecc-datfiles)
 ***
-### WIKI
+### Wiki
 [**Screenshots**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/screenshots)
 
 [**Notes**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
