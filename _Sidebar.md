@@ -1,4 +1,6 @@
 ### emuControlCenter
+[HOME](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
+
 [Notes](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
 [Keyboard shortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
