@@ -18,6 +18,8 @@
 
 [**Notes**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
+[**History**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/history)
+
 [**Keyboard shortcuts**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
 
 [**Live! updates**](https://github.com/PhoenixInteractiveNL/ecc-updates)
