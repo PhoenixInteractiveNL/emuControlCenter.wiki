@@ -52,7 +52,8 @@ IMPLEMENTATION STEPS
   `$this->DatabaseFolderButton->connect_simple('clicked', array($this, 'DatabaseFolderSelect'));`
 - ADD A PHP FUNCTION WITH SEARCHBOX
   - Edit file: ecc-system\manager\cGuiPopConfig.php, around line 1500, ADD:
-`  public function DatabaseFolderSelect() {`
+
+    `public function DatabaseFolderSelect() {`
 
     `$oOs = FACTORY::get('manager/Os');`
 
