@@ -24,6 +24,8 @@
 
 [**Live! updates**](https://github.com/PhoenixInteractiveNL/ecc-updates)
 
+[**Howto code examples**](https://github.com/PhoenixInteractiveNL/howtocodeexamples)
+
 [**Programs used**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
 [**Links and Partners**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/linksandpartners)
