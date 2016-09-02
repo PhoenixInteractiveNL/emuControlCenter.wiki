@@ -84,7 +84,7 @@ Button  (TAB GENERAL> Name> DatabaseFolderButton) | (TAB Packing> position> 3)
 
   `}`
 
-- SAVE INI DATA FROM ECC.PHP (RAW EXAMPLE)
+SAVE INI DATA FROM ECC.PHP (RAW EXAMPLE)
 --------------------------------------------
 `$ini = new INI('..\ecc-user-configs\config\ecc_general.ini');`
 
