@@ -3,15 +3,15 @@
 
 [**Forum**](http://eccforum.phoenixinteractive.nl)
 ***
-### Social
-[**Facebook**](https://www.facebook.com/emuControlCenter/)
-***
 ### Downloads
 [**Latest developement version**](https://phoenixinteractivenl.github.io/emuControlCenter/)
 
 [**Tagged releases**](https://github.com/PhoenixInteractiveNL/emuControlCenter/releases)
 
 [**ECC DAT Files**](https://github.com/PhoenixInteractiveNL/ecc-datfiles)
+***
+### Social
+[**Facebook**](https://www.facebook.com/emuControlCenter/)
 ***
 ### Wiki
 [**Screenshots**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/screenshots)
