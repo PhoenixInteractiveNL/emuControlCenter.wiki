@@ -13,17 +13,18 @@ IMPLEMENTATION STEPS
 - ADD a PNG "ecc_config_database.png" to the path "ecc-themes\default\icon".
 - LOAD the PNG into the GUI
   - Edit file: cGuiPopConfig, around line 752, ADD:
-    $this->DatabaseFolderImage->set_from_file(FACTORY::get('manager/GuiTheme')->getThemeFolder('icon/ecc_config_database.png'));
+    `$this->DatabaseFolderImage->set_from_file(FACTORY::get('manager/GuiTheme')`
+->getThemeFolder('icon/ecc_config_database.png'));
 
 2. CONFIG LABEL LANGUAGE (example NL)
 - ADD label translation section in the i18n
   - Edit file: ecc-system\translations\nl\i18n_popupConfig.php, at the NEAR END, ADD:
-    /* ECCVERSION */
-    'DatabaseFolderLabel' =>
-    "Database map",
+`    /* ECCVERSION */`
+    `'DatabaseFolderLabel' =>`
+    `"Database map",`
 - LOAD label from i18n config into GUI
   - Edit file: ecc-system\manager\cGuiPopConfig.php, around line 1050, ADD:
-    $this->DatabaseFolderLabel->set_text(I18N::get('popupConfig', 'DatabaseFolderLabel'));
+`    $this->DatabaseFolderLabel->set_text(I18N::get('popupConfig', 'DatabaseFolderLabel'));`
 
 3A. LOAD TEXTBOX DATA
 - ADD config section/option into ecc config.
