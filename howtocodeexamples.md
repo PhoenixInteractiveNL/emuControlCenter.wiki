@@ -12,7 +12,7 @@ Textbox (TAB GENERAL> Name> DatabaseFolderTextbox) | (TAB Packing> position> 2)
 
 Button  (TAB GENERAL> Name> DatabaseFolderButton) | (TAB Packing> position> 3)
 
-## IMPLEMENTATION STEPS
+### IMPLEMENTATION STEPS
 
 1. CONFIGURE IMAGE
 - ADD a PNG "ecc_config_database.png" to the path "ecc-themes\default\icon".
