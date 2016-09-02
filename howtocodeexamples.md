@@ -1,14 +1,19 @@
 TEXTBOX WITH SEARCH BUTTON (example "database folder")
 --------------------------------------------
 ADD TO GUI > HBOX with 4 items:
+
 Items:
+
 Image   (TAB GENERAL> Name> DatabaseFolderImage) | (TAB Packing> position> 0)
+
 Label   (TAB GENERAL> Name> DatabaseFolderLabel) | (TAB Packing> position> 1)
+
 Textbox (TAB GENERAL> Name> DatabaseFolderTextbox) | (TAB Packing> position> 2)
+
 Button  (TAB GENERAL> Name> DatabaseFolderButton) | (TAB Packing> position> 3)
 
 IMPLEMENTATION STEPS
-------------------------------
+
 1. CONFIGURE IMAGE
 - ADD a PNG "ecc_config_database.png" to the path "ecc-themes\default\icon".
 - LOAD the PNG into the GUI
