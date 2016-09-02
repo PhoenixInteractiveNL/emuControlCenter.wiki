@@ -53,12 +53,19 @@ IMPLEMENTATION STEPS
 - ADD A PHP FUNCTION WITH SEARCHBOX
   - Edit file: ecc-system\manager\cGuiPopConfig.php, around line 1500, ADD:
 `  public function DatabaseFolderSelect() {`
+
     `$oOs = FACTORY::get('manager/Os');`
+
     `$path = realpath($this->DatabaseFolderTextbox->get_text());`
+
     `$title = I18N::get('popupConfig', 'dialogDatabaseFolder');`
+
     `$path_new = $oOs->openChooseFolderDialog($path, $title, false);`
+
     `$path_new = $oOs->eccSetRelativeDir($path_new);`
+
     `if ($path_new) $this->DatabaseFolderTextbox->set_text($path_new);`
+
   `}`
 
 - SAVE INI DATA FROM ECC.PHP (RAW EXAMPLE)
