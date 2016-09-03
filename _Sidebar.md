@@ -24,7 +24,9 @@
 
 [**Live! updates**](https://github.com/PhoenixInteractiveNL/ecc-updates)
 
-[**HowTo code examples**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtocodeexamples)
+[**HowTo - Code examples**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtocodeexamples)
+
+[**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/loaderanimations)
 
 [**Programs used**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
