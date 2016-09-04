@@ -266,7 +266,7 @@ INSERT INTO [mdata]
 
 - Edit file: ecc-system\manager\cEccUpdate.php, around line 50, ADD:
 
-`  case $eccDbVersion < '1.2003':`
+  `case $eccDbVersion < '1.2003':`
 
     `if ($this->updateEccFromConfig('1.2003')) $this->updateEccDbVersion('1.2003');`
 
