@@ -1,7 +1,7 @@
 *** ECC HowTo code examples
 
-[**HowTo - Code examples**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
+[**HowTo - Textbox with search button (GUI)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
 
-[**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
+[**HowTo - Loader animations (MULTIMEDIA)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
 
-[**Misc - SAVE INI DATA FROM ECC.PHP**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosaveinidatafromeccphp)
+[**Misc - Save INI data from ecc.php (CODE)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosaveinidatafromeccphp)
