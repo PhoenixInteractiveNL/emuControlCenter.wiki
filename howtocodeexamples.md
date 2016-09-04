@@ -1,9 +1,9 @@
 *** ECC HowTo code examples
-
-[**HowTo - Textbox with search button (GUI)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
-
-[**HowTo - Add columns to database (DATABASE)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddcolumnstodatabase)
-
-[**HowTo - Loader animations (MULTIMEDIA)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
-
-[**Misc - Save INI data from ecc.php (CODE)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosaveinidatafromeccphp)
+# GUI
+[**HowTo - Textbox with search button**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
+# DATABASE
+[**HowTo - Add columns to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddcolumnstodatabase)
+# MULTIMEDIA
+[**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
+# CODE
+[**Misc - Save INI data from ecc.php**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosaveinidatafromeccphp)
