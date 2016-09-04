@@ -263,10 +263,13 @@ INSERT INTO [mdata]
 `DROP TABLE [mdata_TEMP];`
 
 2. ADD NEW UPDATE FILE TO ECC STARTUP CONFIGURATION
+
 - Edit file: ecc-system\manager\cEccUpdate.php, around line 50, ADD:
 
 `  case $eccDbVersion < '1.2003':`
+
     `if ($this->updateEccFromConfig('1.2003')) $this->updateEccDbVersion('1.2003');`
+
     `else {`
 
       `$errorVersion = '1.2003';`
@@ -276,7 +279,9 @@ INSERT INTO [mdata]
     `}`
 
 3. TRIGGER DATABASE UPDATE
+
 NOTES: You have to increase the version or build to trigger the database.
+
 - Increase the BUILD from 02 to 03:
   - Edit file: ecc-system\ecccore.php, around line 3, CHANGE:
 
