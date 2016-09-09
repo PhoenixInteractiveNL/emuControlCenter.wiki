@@ -3,6 +3,8 @@
 [**HowTo - Textbox with search button**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
 ## DATABASE
 [**HowTo - Add columns to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddcolumnstodatabase)
+
+[**HowTo - Export column data to DAT file**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoexportcolumndatatodatfile)
 ## MULTIMEDIA
 [**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
 ## CODE
