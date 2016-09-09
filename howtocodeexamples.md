@@ -5,6 +5,8 @@
 [**HowTo - Add columns to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddcolumnstodatabase)
 
 [**HowTo - Export column data to DAT file**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoexportcolumndatatodatfile)
+
+[**HowTo - Import DAT file columns to ECC database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoimportdatfilecolumnstoeccdatabase)
 ## MULTIMEDIA
 [**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
 ## CODE
