@@ -1,16 +1,19 @@
 ADD COLUMNS TO DATABASE (example "mdata" table)
 --------------------------------------------
 NOTES:
+
 The ECC database version is based on ECC version and build.
 Example: a ECC v1.20 Build 02 will have a database version string of "1.2002"
-The database version is stored in the database in table "eccdb_state" in the column: "version"
+The database version is stored in the database in table "eccdb_state" in the column: "version".
 
 So, in this particulair case we add some columns to the existing database.
 
-1. CREATE PHP UPDATE FILE FOR DATABASE
-- NOTES: You have to create a PHP update file in the folder "ecc-system\updates" HIGHER then the current
-  ecc release/db version, so in this example "update_1.2003.php"
-- First create an TEMP-Table like the old one, these tables are (< ECC v1.20)
+* CREATE PHP UPDATE FILE FOR DATABASE
+
+NOTES: You have to create a PHP update file in the folder "ecc-system\updates" HIGHER then the current
+ecc release/db version, so in this example "update_1.2003.php"
+
+First create an TEMP-Table like the old one, these tables are (< ECC v1.20)
 
 `CREATE TABLE [mdata_TEMP] (`
 
@@ -82,25 +85,25 @@ So, in this particulair case we add some columns to the existing database.
 
 `[filesize] INTEGER  NULL`
 
-- Then insert old data into "TEMP-Table".
+Then insert old data into "TEMP-Table".
 
 `INSERT INTO [mdata_TEMP] SELECT * FROM [mdata];`
 
-- Then drop original table.
+Then drop original table.
 
 `DROP TABLE [mdata];`
 
-- Then create the new table structure with new columns:
+Then create the new table structure with new columns:
 
-  - [description]
+_[description]_
 
-  - [perspective]
+_[perspective]_
 
-  - [visual]
+_[visual]_
 
-  - [gameplay]
+_[gameplay]_
 
-- So all columns will be like:
+So all columns will be like:
 
 `CREATE TABLE [mdata] (`
 
@@ -180,7 +183,7 @@ So, in this particulair case we add some columns to the existing database.
 
 `[filesize] INTEGER  NULL`
 
-- Now insert old data into the "new table".
+Now insert old data into the "new table".
 
 INSERT INTO [mdata]
 
@@ -258,13 +261,13 @@ INSERT INTO [mdata]
 
 `SELECT * FROM [mdata_TEMP];`
 
-- Now drop the "TEMP-Table"
+Now drop the "TEMP-Table"
 
 `DROP TABLE [mdata_TEMP];`
 
-2. ADD NEW UPDATE FILE TO ECC STARTUP CONFIGURATION
+* ADD NEW UPDATE FILE TO ECC STARTUP CONFIGURATION
 
-- Edit file: ecc-system\manager\cEccUpdate.php, around line 50, ADD:
+Edit file: ecc-system\manager\cEccUpdate.php, around line 50, ADD:
 
   `case $eccDbVersion < '1.2003':`
 
@@ -278,11 +281,12 @@ INSERT INTO [mdata]
 
     `}`
 
-3. TRIGGER DATABASE UPDATE
+* TRIGGER DATABASE UPDATE
 
 NOTES: You have to increase the version or build to trigger the database.
 
-- Increase the BUILD from 02 to 03:
-  - Edit file: ecc-system\ecccore.php, around line 3, CHANGE:
+Increase the BUILD from 02 to 03:
+
+Edit file: ecc-system\ecccore.php, around line 3, CHANGE:
 
 `    $build = '03';`
