@@ -14,7 +14,7 @@ Edit file: ecc-system\ecccore.php, around line 380, in the 'freeformSearchFields
 
 Edit file: ecc-system\translations\[LANGUAGE]\i18n_metaStorage.php, around line 50, in the "dropdown_search_fields" array, add:
 
-`	/* 1.2.0 */
+`	/* 1.2.0 */'
 
 	'[[perspective]]' =>
 
@@ -56,25 +56,34 @@ Edit file: ecc-system\ecc.php, around line 7400, add:
 
 				`break;`
 
-### ADD FIELDS TO FASTFILTER
+### ADD FIELDS TO FASTFILTER ON TOP
 
 Edit file: ecc-system\ecc.php, around line 350, add:
 
-`			case 'PERSPECTIVE':`
+`case 'PERSPECTIVE':`
 
-				`$field = 'perspective';`
+`  $field = 'perspective';`
 
-				`break;`
+`  break;`
 
-			`case 'VISUAL':`
+`case 'VISUAL':`
 
-				`$field = 'visual';`
+`  $field = 'visual';`
 
-				`break;`
+`  break;`
 
-			`case 'GAMEPLAY':`
+`case 'GAMEPLAY':`
 
-				`$field = 'gameplay';`
+`  $field = 'gameplay';`
 
+`  break;`
 
+### ADD FIELDS TO FASTFILTER IN MENU
 
+Edit file: ecc-system\ecc.php, around line 4490, add:
+
+`'PERSPECTIVE' => array('romMeta', 'getPerspective'),`
+
+`'VISUAL' => array('romMeta', 'getVisual'),`
+
+`'GAMEPLAY' => array('romMeta', 'getGameplay'),`
