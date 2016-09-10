@@ -28,11 +28,17 @@ _media_nb_info_gameplay_
 Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line 8440, in the META array, add:
 
 `	/* 1.2.0 */		`
+
 	`'lbl_perspective' =>`
+
 		`"Perspectief",		`
+
 	`'lbl_visual' =>`
+
 		`"Visueel",		`
+
 	`'lbl_gameplay' =>`
+
 		`"Gameplay",	`
 
 * Load Labels from translation file(s)
