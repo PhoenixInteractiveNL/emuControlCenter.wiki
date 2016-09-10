@@ -1,3 +1,5 @@
+SET LABELS WITH DATABASE DATA
+--------------------------------------------
 ### ADD TO GUI > 3 rows and 2 columns with items:
 
 Items:
