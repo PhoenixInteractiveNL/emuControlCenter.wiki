@@ -8,7 +8,7 @@ The database version is stored in the database in table "eccdb_state" in the col
 
 So, in this particulair case we add some columns to the existing database.
 
-* CREATE PHP UPDATE FILE FOR DATABASE
+### CREATE PHP UPDATE FILE FOR DATABASE
 
 NOTES: You have to create a PHP update file in the folder "ecc-system\updates" HIGHER then the current
 ecc release/db version, so in this example "update_1.2003.php"
@@ -265,7 +265,7 @@ Now drop the "TEMP-Table"
 
 `DROP TABLE [mdata_TEMP];`
 
-* ADD NEW UPDATE FILE TO ECC STARTUP CONFIGURATION
+### ADD NEW UPDATE FILE TO ECC STARTUP CONFIGURATION
 
 Edit file: ecc-system\manager\cEccUpdate.php, around line 50, ADD:
 
@@ -281,11 +281,11 @@ Edit file: ecc-system\manager\cEccUpdate.php, around line 50, ADD:
 
     `}`
 
-* TRIGGER DATABASE UPDATE
+### TRIGGER DATABASE UPDATE
 
 NOTES: You have to increase the version or build to trigger the database.
 
-Increase the BUILD from 02 to 03:
+* Increase the BUILD from 02 to 03:
 
 Edit file: ecc-system\ecccore.php, around line 3, CHANGE:
 
