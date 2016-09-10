@@ -37,7 +37,7 @@ Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line 8440, i
 
 * Load Labels from translation file(s)
 
-Edit file: ecc-systemecc.php, around line 8440, add:
+Edit file: ecc-system\ecc.php, around line 8440, add:
 
 `$this->setSpanMarkup($this->infotab_lbl_perspective, I18N::get('meta', 'lbl_perspective'), false, 'b', false);`
 
@@ -47,7 +47,7 @@ Edit file: ecc-systemecc.php, around line 8440, add:
 
 ### FILL GUI LABELS WITH DATA
 
-around line 3085, add:
+Edit file: ecc-system\ecc.php, around line 3085, add:
 
 `$this->setSpanMarkup($this->media_nb_info_perspective, $romMeta->getPerspective());`
 
