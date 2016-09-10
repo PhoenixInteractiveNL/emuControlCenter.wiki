@@ -1,6 +1,6 @@
 EXPORT DATABSE DATA TO DAT FILE (example expand exported metadata)
 --------------------------------------------
-* DEFINE NEW LINE TERMINATOR
+### DEFINE NEW LINE TERMINATOR
 
 Add lineterminator for new version, 4 extra fields are exported in ECC v1.20+
 
@@ -12,7 +12,7 @@ Edit file: ecc-system\manager\cDatFileImport.php, around line 710, ADD:
 
 `    break;`
 
-* DEFINE CSV LOCATION TO ECC DATABASE COLUMNS
+### DEFINE CSV LOCATION TO ECC DATABASE COLUMNS
 
 around line 780, ADD:
 
