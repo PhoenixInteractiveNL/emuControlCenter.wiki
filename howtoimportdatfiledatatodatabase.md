@@ -1,4 +1,4 @@
-EXPORT DATABSE DATA TO DAT FILE (example expand exported metadata)
+EXPORT DATABASE DATA TO DAT FILE (example expand exported metadata)
 --------------------------------------------
 ### DEFINE NEW LINE TERMINATOR
 
