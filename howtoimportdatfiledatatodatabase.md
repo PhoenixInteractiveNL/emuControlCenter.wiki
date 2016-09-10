@@ -4,7 +4,7 @@ EXPORT DATABASE DATA TO DAT FILE (example expand exported metadata)
 
 Add lineterminator for new version, 4 extra fields are exported in ECC v1.20+
 
-Edit file: ecc-system\manager\cDatFileImport.php, around line 710, ADD:
+Edit file: ecc-system\manager\cDatFileImport.php, around line 710, add:
 
 `  case '1.2003':`
 
@@ -14,7 +14,7 @@ Edit file: ecc-system\manager\cDatFileImport.php, around line 710, ADD:
 
 ### DEFINE CSV LOCATION TO ECC DATABASE COLUMNS
 
-around line 780, ADD:
+around line 780, add:
 
 `    // v1.2003`
 
@@ -32,7 +32,7 @@ around line 780, ADD:
 
 ### IMPORT DATA TO ECC DATABASE COLUMNS
 
-around line 900, ADD:
+around line 900, add:
 
 `  perspective,`
 
@@ -42,7 +42,7 @@ around line 900, ADD:
 
 `  description`
 
-around line 940 (add metadate function), ADD:
+around line 940 (add metadate function), add:
 
 `  '".sqlite_escape_string($data['perspective'])."',`
 
@@ -53,7 +53,7 @@ around line 940 (add metadate function), ADD:
 `  '".sqlite_escape_string($data['description'])."'`
 
 
-around line 980 (update metadata function), ADD:
+around line 980 (update metadata function), add:
 
 `  perspective = ".sqlite_escape_string($data['perspective']).",`
 
