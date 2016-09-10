@@ -22,15 +22,39 @@ _media_nb_info_visual_
 _media_nb_info_gameplay_
 
 
+### TRANSLATE GUI STATIC LABELS
+* Add labels to translation file
+
+Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line 8440, in the META array, add:
+
+`	/* 1.2.0 */		`
+	`'lbl_perspective' =>`
+		`"Perspectief",		`
+	`'lbl_visual' =>`
+		`"Visueel",		`
+	`'lbl_gameplay' =>`
+		`"Gameplay",	`
+
+* Load Labels from translation file(s)
+
+Edit file: ecc-systemecc.php, around line 8440, add:
+
+`$this->setSpanMarkup($this->infotab_lbl_perspective, I18N::get('meta', 'lbl_perspective'), false, 'b', false);`
+
+`$this->setSpanMarkup($this->infotab_lbl_visual, I18N::get('meta', 'lbl_visual'), false, 'b', false);`
+
+`$this->setSpanMarkup($this->infotab_lbl_gameplay, I18N::get('meta', 'lbl_gameplay'), false, 'b', false);`
+
 ### FILL GUI LABELS WITH DATA
 
-Edit file: ecc-system\ecc.php, around line 3085, add:
+around line 3085, add:
 
 `$this->setSpanMarkup($this->media_nb_info_perspective, $romMeta->getPerspective());`
 
 `$this->setSpanMarkup($this->media_nb_info_visual, $romMeta->getVisual());`
 
 `$this->setSpanMarkup($this->media_nb_info_gameplay, $romMeta->getGameplay());`
+
 
 ### ADD COLUMN TO ROM METADATA CHECKSUM
 Edit file: ecc-system\manager\model\RomMeta.php, around line 130 ($checksumInclude array), add:
