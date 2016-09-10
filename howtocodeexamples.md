@@ -3,6 +3,8 @@
 [**HowTo - Textbox with search button**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
 
 [**HowTo - Set labels with database data**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosetlabelswithdatabasedata)
+
+[**HowTo - Add quickfilters for metadata**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddquickfiltersformetadata)
 ## DATABASE
 [**HowTo - Add columns to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddcolumnstodatabase)
 
