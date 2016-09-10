@@ -33,7 +33,7 @@ Edit file: ecc-system\ecc.php, around line 3085, add:
 `$this->setSpanMarkup($this->media_nb_info_gameplay, $romMeta->getGameplay());`
 
 ### ADD COLUMN TO ROM METADATA CHECKSUM
-Edit file: ecc-system\manager\RomMeta.php, around line 130 ($checksumInclude array), add:
+Edit file: ecc-system\manager\model\RomMeta.php, around line 130 ($checksumInclude array), add:
 
 `  'perspective',`
 
