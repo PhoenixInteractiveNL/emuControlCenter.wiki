@@ -30,10 +30,8 @@ Edit file: ecc-system\ecc.php, around line 3085, add:
 
 `$this->setSpanMarkup($this->media_nb_info_gameplay, $romMeta->getGameplay());`
 
-Edit file: ecc-system\manager\RomMeta.php
-
 ### ADD COLUMN TO ROM METADATA CHECKSUM
-around line 130 ($checksumInclude array), add:
+Edit file: ecc-system\manager\RomMeta.php, around line 130 ($checksumInclude array), add:
 
 `  'perspective',`
 
@@ -50,10 +48,8 @@ around line 386 (function fillFromDatabase), add:
 
 `  $this->setGameplay($dbEntry['md_gameplay']);`
 
-Edit file: ecc-system\manager\cTreeviewData.php
-
 ### ADD NEW DATA TO SQL FIELDS
-around line 60 ($sqlFields), add:
+Edit file: ecc-system\manager\cTreeviewData.php, around line 60 ($sqlFields), add:
 
 `  md.perspective as md_perspective,`
 
