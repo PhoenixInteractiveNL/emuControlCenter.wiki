@@ -206,4 +206,20 @@ around line 150, add these functions:
 		return $this->Visual;
 	}	
 
+* Add new fields to functions (save data)
+
+around line 640 (function: update_file_info), add:
+
+	perspective = ".sqlite_escape_string($data['perspective']).",
+	visual = ".sqlite_escape_string($data['visual']).",
+
+around line 690 (function: insert_file_info), add:
+
+	perspective,
+	visual,
+
+around line 730 (function: insert_file_info), add:
+
+	'".sqlite_escape_string($data['perspective'])."',
+	'".sqlite_escape_string($data['visual'])."',
 
