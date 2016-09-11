@@ -4,7 +4,7 @@
 
 [**HowTo - Set labels with database data**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosetlabelswithdatabasedata)
 
-[**HowTo - Set dropdown with database data**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosetdropdownwithdatabasedata)
+[**HowTo - Add new dropdowns with options (MAIN GUI)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddnewdropdownswithoptionsmaingui)
 
 [**HowTo - Add quickfilters for metadata**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddquickfiltersformetadata)
 ## DATABASE
