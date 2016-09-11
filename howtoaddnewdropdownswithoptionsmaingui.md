@@ -171,7 +171,7 @@ around line 386 (function fillFromDatabase), add:
 
 `  $this->setVisual($dbEntry['md_visual']);`
 
-### STORE METADATA IN DATBASE
+### STORE METADATA IN DATABASE 01
 around line 510 (function store), add:
 
 	perspective = ".$this->getCleanInteger($this->getPerspective()).",
@@ -222,4 +222,3 @@ around line 730 (function: insert_file_info), add:
 
 	'".sqlite_escape_string($data['perspective'])."',
 	'".sqlite_escape_string($data['visual'])."',
-
