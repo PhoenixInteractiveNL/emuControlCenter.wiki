@@ -222,3 +222,40 @@ around line 730 (function: insert_file_info), add:
 
 	'".sqlite_escape_string($data['perspective'])."',
 	'".sqlite_escape_string($data['visual'])."',
+
+## ADD OPTIONS TO META EDITOR
+
+### ADD TO GUI (META EDITOR) > 2 rows and 2 columns with items:
+
+* Static labels (left side)
+
+_labelMetaEditPerspective_
+
+_labelMetaEditVisual_
+
+* Combo boxes (right side)
+
+_GtkComboBox > cb_perspective_
+
+_GtkComboBox > cb_visual_
+
+### LOAD SETTINGS FROM DATABASE (META EDIT GUI)
+Edit file: ecc-system\ecc.php, around line 5555 (function: metaEditPopupOpen), add:
+
+		// perspective (before $mdata['md_perspective'] = 0) // Added 2016-09-11 v1.20
+		$perspective = $romMeta->getPerspective();
+		if (!$this->obj_perspective) $this->obj_perspective = new IndexedCombobox($this->cb_perspective, false, $this->dropdownPerspective);
+		if ($perspective === null) $perspective = 0;
+		$this->cb_perspective->set_active($perspective);
+
+		// visual (before $mdata['md_visual'] = 0) // Added 2016-09-11 v1.20
+		$visual = $romMeta->getPerspective();
+		if (!$this->obj_visual) $this->obj_visual = new IndexedCombobox($this->cb_visual, false, $this->dropdownVisual);
+		if ($visual === null) $visual = 0;
+		$this->cb_visual->set_active($visual);
+
+### SAVE SETTINGS FROM DATABASE (META EDIT GUI)
+Edit file: ecc-system\ecc.php, around line 6050 (function: metaEditPopupSave), add:
+
+		$romMeta->setPerspective($this->cb_perspective->get_active());
+		$romMeta->setVisual($this->cb_visual->get_active());
