@@ -31,7 +31,6 @@ _media_nb_info_perspective_
 
 _media_nb_info_visual_
 
-
 * Event boxes (right side)
 
 _GtkEventBox > nbMediaInfoStatePerspectiveEvent_
@@ -41,31 +40,20 @@ _GtkEventBox > nbMediaInfoStateVisualEvent_
 ### TRANSLATE GUI STATIC LABELS
 * Add labels to translation file
 
-Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line 8440, in the META array, add:
+Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line 90, in the META array, add:
 
-`	/* 1.2.0 */		`
-
-	`'lbl_perspective' =>`
-
-		`"Perspectief",		`
-
-	`'lbl_visual' =>`
-
-		`"Visueel",		`
-
-	`'lbl_gameplay' =>`
-
-		`"Gameplay",	`
+	/* 1.20 */
+	'lbl_perspective' =>
+		"Perspectief",	
+	'lbl_visual' =>
+		"Visueel",	
 
 * Load Labels from translation file(s)
 
-Edit file: ecc-system\ecc.php, around line 8440, add:
+Edit file: ecc-system\ecc.php, around line 8480, add:
 
-`$this->setSpanMarkup($this->infotab_lbl_perspective, I18N::get('meta', 'lbl_perspective'), false, 'b', false);`
-
-`$this->setSpanMarkup($this->infotab_lbl_visual, I18N::get('meta', 'lbl_visual'), false, 'b', false);`
-
-`$this->setSpanMarkup($this->infotab_lbl_gameplay, I18N::get('meta', 'lbl_gameplay'), false, 'b', false);`
+		$this->setSpanMarkup($this->infotab_lbl_perspective, I18N::get('meta', 'lbl_perspective'), false, 'b', false);
+		$this->setSpanMarkup($this->infotab_lbl_visual, I18N::get('meta', 'lbl_visual'), false, 'b', false);
 
 ### FILL GUI LABELS WITH DATA
 
