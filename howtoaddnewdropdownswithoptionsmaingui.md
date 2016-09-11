@@ -194,4 +194,16 @@ Edit file: ecc-system\manager\cTreeviewData.php, around line 60 ($sqlFields), ad
 
 `  md.visual as md_visual,`
 
-`  md.gameplay as md_gameplay,`
+* Add new functions to get and store data
+
+around line 150, add these functions:
+
+	public function setVisual($visual){
+		$this->Visual = $visual;
+	}
+
+	public function getVisual(){
+		return $this->Visual;
+	}	
+
+
