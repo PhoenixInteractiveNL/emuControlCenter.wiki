@@ -78,8 +78,46 @@ Edit file: ecc-system\ecc.php, around line 930, add:
 		$this->nbMediaInfoStateVisualEvent->connect_simple_after('button-press-event', array($this, 'simpleContextMenu'), I18N::get('meta', 'lbl_visual').'?', $this->dropdownVisual, 'metaEditDirectUpdate', 'setVisual', true);
 		$this->nbMediaInfoStateVisualEvent->modify_bg(Gtk::STATE_NORMAL, GdkColor::parse($this->colEventOptionSelect2));
 
+### TRANSLATE DROPDOWN LABELS (example dutch)
+* Add labels to translation file
 
+Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line, at the end add these array's, add:
 
+/* 1.20 */
+$i18n['dropdownVisual'] = array(
+	'unknown' =>
+		"Onbekend",
+	'2D scrolling' =>
+		"2D scrollend",
+	'Cinematic camera' =>
+		"Cinematische camera",
+	'Fixed / Flip-screen' =>
+		"Vast / Flip-screen",
+	'Free-roaming camera' =>
+		"Vrije camera",
+	'Isometric' =>
+		"Isometrisc",
+);
+
+/* 1.20 */
+$i18n['dropdownPerspective'] = array(
+	'unknown' =>
+		"Onbekend",
+	'1st-person' =>
+		"1e persoon",
+	'3rd-person' =>
+		"3e Persoon",
+	'Behind view' =>
+		"Van achteren",
+	'Birds-eye view' =>
+		"Vogel-oog zicht",
+	'Side view' =>
+		"Vanaf de zijkant",
+	'Text-based / Spreadsheet' =>
+		"Tekst gebasseerd / Spreadsheet",
+	'Top-down' =>
+		"Van boven af",
+);
 
 
 ### ADD COLUMN TO ROM METADATA CHECKSUM
