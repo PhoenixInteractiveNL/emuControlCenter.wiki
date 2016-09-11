@@ -171,7 +171,7 @@ around line 386 (function fillFromDatabase), add:
 
 `  $this->setVisual($dbEntry['md_visual']);`
 
-### STORE METADATA IN DATABASE 01
+### STORE METADATA IN DATABASE
 around line 510 (function store), add:
 
 	perspective = ".$this->getCleanInteger($this->getPerspective()).",
