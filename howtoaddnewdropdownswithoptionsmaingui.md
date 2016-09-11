@@ -239,6 +239,12 @@ _GtkComboBox > cb_perspective_
 
 _GtkComboBox > cb_visual_
 
+### LOAD TRANSLATIONS FOR LABELS (META EDIT GUI)
+Edit file: ecc-system\ecc.php, around line 5465 (function: metaEditPopupOpen), add:
+
+	$this->labelMetaEditPerspective->set_markup(i18n::get('meta', 'lbl_perspective'));
+	$this->labelMetaEditVisual->set_markup(i18n::get('meta', 'lbl_visual'));
+
 ### LOAD SETTINGS FROM DATABASE (META EDIT GUI)
 Edit file: ecc-system\ecc.php, around line 5555 (function: metaEditPopupOpen), add:
 
