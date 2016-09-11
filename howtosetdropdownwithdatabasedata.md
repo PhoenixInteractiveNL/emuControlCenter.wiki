@@ -1,7 +1,6 @@
 SET DROPDOWN WITH DATABASE DATA (example 2 fields)
 --------------------------------------------
 ### ADD DROPDOWN OPTIONS TO ECCCORE
-
 Edit file: ecc-system\ecccore.php, around line 490, add these arrays:
 
 	'dropdownPerspective' => array(
@@ -22,6 +21,13 @@ Edit file: ecc-system\ecccore.php, around line 490, add these arrays:
 		3 => 'Free-roaming camera',
 		4 => 'Isometric',
 	),	
+
+### LOAD DROPDOWN OPTIONS FROM ECCCORE
+Edit file: ecc-system\ecc.php, around line 7840 (funtion: loadEccConfig), add:
+
+	$this->dropdownPerspective = $mngrValidator->getEccCoreKey('dropdownPerspective');
+	$this->dropdownVisual = $mngrValidator->getEccCoreKey('dropdownVisual');
+
 
 ### ADD TO GUI > 2 rows and 2 columns with items:
 
