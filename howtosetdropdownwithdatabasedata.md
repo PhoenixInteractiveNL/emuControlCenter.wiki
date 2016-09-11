@@ -4,22 +4,24 @@ SET DROPDOWN WITH DATABASE DATA (example 2 fields)
 Edit file: ecc-system\ecccore.php, around line 490, add these arrays:
 
 	'dropdownPerspective' => array(
-		0 => '1st-person',
-		1 => '3rd-person',
-		2 => 'Audio game',
-		3 => 'Behind view',
-		4 => 'Birds-eye view',
-		5 => 'Side view',
-		6 => 'Text-based / Spreadsheet',
-		7 => 'Top-down',
+		0 => 'unknown',
+		1 => '1st-person',
+		2 => '3rd-person',
+		3 => 'Audio game',
+		4 => 'Behind view',
+		5 => 'Birds-eye view',
+		6 => 'Side view',
+		7 => 'Text-based / Spreadsheet',
+		8 => 'Top-down',
 	),
 
 	'dropdownVisual' => array(
-		0 => '2D scrolling',
-		1 => 'Cinematic camera',
-		2 => 'Fixed / Flip-screen',
-		3 => 'Free-roaming camera',
-		4 => 'Isometric',
+		0 => 'unknown',
+		1 => '2D scrolling',
+		2 => 'Cinematic camera',
+		3 => 'Fixed / Flip-screen',
+		4 => 'Free-roaming camera',
+		5 => 'Isometric',
 	),	
 
 ### LOAD DROPDOWN OPTIONS FROM ECCCORE
@@ -61,15 +63,23 @@ Edit file: ecc-system\ecc.php, around line 8480, add:
 		$this->setSpanMarkup($this->infotab_lbl_perspective, I18N::get('meta', 'lbl_perspective'), false, 'b', false);
 		$this->setSpanMarkup($this->infotab_lbl_visual, I18N::get('meta', 'lbl_visual'), false, 'b', false);
 
-### FILL GUI LABELS WITH DATA
+### CONNECT EVENTS TO DROPDOWNCONTROL
+NOTES: Color effects are set with colEventOptionSelect1 / colEventOptionSelect2
 
-Edit file: ecc-system\ecc.php, around line 3085, add:
+Edit file: ecc-system\ecc.php, around line 930, add:
 
-`$this->setSpanMarkup($this->media_nb_info_perspective, $romMeta->getPerspective());`
+		// perspective
+		$this->dropdownPerspective = I18n::translateArray('dropdownPerspective', $this->dropdownPerspective);
+		$this->nbMediaInfoStatePerspectiveEvent->connect_simple_after('button-press-event', array($this, 'simpleContextMenu'), I18N::get('meta', 'lbl_perspective').'?', $this->dropdownPerspective, 'metaEditDirectUpdate', 'setPerspective', true);
+		$this->nbMediaInfoStatePerspectiveEvent->modify_bg(Gtk::STATE_NORMAL, GdkColor::parse($this->colEventOptionSelect1));
 
-`$this->setSpanMarkup($this->media_nb_info_visual, $romMeta->getVisual());`
+		// visual
+		$this->dropdownVisual = I18n::translateArray('dropdownVisual', $this->dropdownVisual);
+		$this->nbMediaInfoStateVisualEvent->connect_simple_after('button-press-event', array($this, 'simpleContextMenu'), I18N::get('meta', 'lbl_visual').'?', $this->dropdownVisual, 'metaEditDirectUpdate', 'setVisual', true);
+		$this->nbMediaInfoStateVisualEvent->modify_bg(Gtk::STATE_NORMAL, GdkColor::parse($this->colEventOptionSelect2));
 
-`$this->setSpanMarkup($this->media_nb_info_gameplay, $romMeta->getGameplay());`
+
+
 
 
 ### ADD COLUMN TO ROM METADATA CHECKSUM
