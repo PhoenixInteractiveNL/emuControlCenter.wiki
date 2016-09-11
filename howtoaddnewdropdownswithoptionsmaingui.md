@@ -255,7 +255,7 @@ Edit file: ecc-system\ecc.php, around line 5555 (function: metaEditPopupOpen), a
 		$this->cb_perspective->set_active($perspective);
 
 		// visual (before $mdata['md_visual'] = 0) // Added 2016-09-11 v1.20
-		$visual = $romMeta->getPerspective();
+		$visual = $romMeta->getVisual();
 		if (!$this->obj_visual) $this->obj_visual = new IndexedCombobox($this->cb_visual, false, $this->dropdownVisual);
 		if ($visual === null) $visual = 0;
 		$this->cb_visual->set_active($visual);
