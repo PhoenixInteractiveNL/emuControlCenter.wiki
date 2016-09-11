@@ -146,9 +146,16 @@ Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line, at the
 
 `);`
 
+### UPDATE ROM PANEL (ON CHANGE)
+Edit file: ecc-system\ecc.php, around line 3070 (function: updateRomInfoPanel), add:
 
+				// option perspective
+				$perspective = (!$romMeta->getPerspective()) ? 0 : $romMeta->getPerspective();
+				$this->setSpanMarkup($this->media_nb_info_perspective, $this->dropdownPerspective[$perspective]);
 
-
+				// option visual
+				$visual = (!$romMeta->getVisual()) ? 0 : $romMeta->getVisual();
+				$this->setSpanMarkup($this->media_nb_info_visual, $this->dropdownVisual[$visual]);
 
 ### ADD COLUMN TO ROM METADATA CHECKSUM
 Edit file: ecc-system\manager\model\RomMeta.php, around line 130 ($checksumInclude array), add:
@@ -157,8 +164,6 @@ Edit file: ecc-system\manager\model\RomMeta.php, around line 130 ($checksumInclu
 
 `  'visual',`
 
-`  'gameplay',`
-
 ### GET METADATA FROM DATABASE
 around line 386 (function fillFromDatabase), add:
 
@@ -166,7 +171,21 @@ around line 386 (function fillFromDatabase), add:
 
 `  $this->setVisual($dbEntry['md_visual']);`
 
-`  $this->setGameplay($dbEntry['md_gameplay']);`
+### STORE METADATA IN DATBASE
+around line 510 (function store), add:
+
+	perspective = ".$this->getCleanInteger($this->getPerspective()).",
+	visual = ".$this->getCleanInteger($this->getVisual()).",
+
+around line 550 (function store), add:
+
+	perspective,
+	visual,
+
+around line 590 (function store), add:
+
+	".$this->getCleanInteger($this->getPerspective()).",
+	".$this->getCleanInteger($this->getVisual()).",
 
 ### ADD NEW DATA TO SQL FIELDS
 Edit file: ecc-system\manager\cTreeviewData.php, around line 60 ($sqlFields), add:
