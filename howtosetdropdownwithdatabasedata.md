@@ -83,41 +83,71 @@ Edit file: ecc-system\ecc.php, around line 930, add:
 
 Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line, at the end add these array's, add:
 
-/* 1.20 */
-$i18n['dropdownVisual'] = array(
-	'unknown' =>
-		"Onbekend",
-	'2D scrolling' =>
-		"2D scrollend",
-	'Cinematic camera' =>
-		"Cinematische camera",
-	'Fixed / Flip-screen' =>
-		"Vast / Flip-screen",
-	'Free-roaming camera' =>
-		"Vrije camera",
-	'Isometric' =>
-		"Isometrisc",
-);
+`$i18n['dropdownVisual'] = array(`
 
-/* 1.20 */
-$i18n['dropdownPerspective'] = array(
-	'unknown' =>
-		"Onbekend",
-	'1st-person' =>
-		"1e persoon",
-	'3rd-person' =>
-		"3e Persoon",
-	'Behind view' =>
-		"Van achteren",
-	'Birds-eye view' =>
-		"Vogel-oog zicht",
-	'Side view' =>
-		"Vanaf de zijkant",
-	'Text-based / Spreadsheet' =>
-		"Tekst gebasseerd / Spreadsheet",
-	'Top-down' =>
-		"Van boven af",
-);
+	`'unknown' =>`
+
+		`"Onbekend",`
+
+	`'2D scrolling' =>`
+
+		`"2D scrollend",`
+
+	`'Cinematic camera' =>`
+
+		`"Cinematische camera",`
+
+	`'Fixed / Flip-screen' =>`
+
+		`"Vast / Flip-screen",`
+
+	`'Free-roaming camera' =>`
+
+		`"Vrije camera",`
+
+	`'Isometric' =>`
+
+		`"Isometrisch",`
+`);`
+
+`$i18n['dropdownPerspective'] = array(`
+
+	`'unknown' =>`
+
+		`"Onbekend",`
+
+	`'1st-person' =>`
+
+		`"1e persoon",`
+
+	`'3rd-person' =>`
+
+		`"3e Persoon",`
+
+	`'Behind view' =>`
+
+		`"Van achteren",`
+
+	`'Birds-eye view' =>`
+
+		`"Vogel-oog zicht",`
+
+	`'Side view' =>`
+
+		`"Vanaf de zijkant",`
+
+	`'Text-based / Spreadsheet' =>`
+
+		`"Tekst gebasseerd / Spreadsheet",`
+
+	`'Top-down' =>`
+
+		`"Van boven af",`
+
+`);`
+
+
+
 
 
 ### ADD COLUMN TO ROM METADATA CHECKSUM
