@@ -1,8 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/ecc_splashscreen_120.png)
-
-**ECC v1.20 (2016-08-10) THE GITHUB RELEASE**
-
-**This GITHUB RELEASE means ECC is 'Jailbreaked' in some sort of kind to remove limitations and improve it further with the rest of the world ;-)**
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/ecc_splashscreen_121.png)
 
 ### About
 Get the best multi-emulator frontend! - Manage roms for more than 190 gaming platforms with one tool!
