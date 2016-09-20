@@ -1,3 +1,5 @@
+### HowTo Debug ECC PHP code
+***
 You can debug ECC PHP code the following way:
 
 * Create a BAT or CMD file in the ECC root folder with the folowing contents:
