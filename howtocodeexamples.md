@@ -19,5 +19,7 @@
 [**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
 ## CODE
 [**Misc - Save INI data from ecc.php**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosaveinidatafromeccphp)
+## DATFILE
+[**HowTo - Convert XML to CLR MAME datfile**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoconvertxmltoclrmamedatfile)
 ## DEBUG
 [**Debug ECC PHP code**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtodebugeccphpcode)
