@@ -49,6 +49,10 @@ It's possible to mount and unmout CD-Image files with Daemon tools LITE, using a
 
 Translatable
 ECC is translatable, so you can choose your desired language, is your language not yet supported?, please register to the forum we'll help you further!
+
+Thanks for translating to:
+
+[DE] Blackering / [EN] ECC & Phoenix / [ES] Jarlaxe / [FR] Cyrille / [GR] Alkis30 / [HU] Gruby & Delirious / [JP] Yoshi Matsu / [NL] Sebastiaan Ebeltjes (Phoenix) / [PT] Namnam / [RU] ALLiGaToR
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_update icon.png)
 
