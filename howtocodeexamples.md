@@ -13,6 +13,8 @@
 [**HowTo - Export column data to DAT file**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoexportcolumndatatodatfile)
 
 [**HowTo - Import DAT file data to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoimportdatfiledatatodatabase)
+
+[**HowTo - DUMP and EXTRACT data from database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtodumpandextractdatafromthedatabase)
 ## MULTIMEDIA
 [**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
 ## CODE
