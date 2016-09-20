@@ -17,3 +17,5 @@
 [**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
 ## CODE
 [**Misc - Save INI data from ecc.php**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosaveinidatafromeccphp)
+## DEBUG
+[**Debug ECC PHP code**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtodebugeccphpcode)
