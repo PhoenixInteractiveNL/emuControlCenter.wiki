@@ -1,38 +1,38 @@
 We have used a variety of freeware programs to make the ECC possible!, here is a small list:
-
+***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_php.png)
 
-PHP 5 (program language & engine)
+### PHP 5 (program language & engine)
 PHP is a widely-used general-purpose scripting language that is especially suited for Web development and can be embedded into HTML.
 http://www.php.net 
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_php-gtk.png)
 
-PHP-GTK (program language extension for PHP) 
+### PHP-GTK (program language extension for PHP) 
 PHP-GTK is an extension for the PHP programming language that implements language bindings for GTK+. It provides an object-oriented interface to GTK+ classes and functions and greatly simplifies writing client-side cross-platform GUI applications.
 http://gtk.php.net
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_gtk.png)
 
-GTK+ (multiplatform graphical user interface)
+### GTK+ (multiplatform graphical user interface)
 GTK+ is a multi-platform toolkit for creating graphical user interfaces. Offering a complete set of widgets, GTK+ is suitable for projects ranging from small one-off projects to complete application suites.
 http://www.gtk.org
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_sqlite.png)
 
-SQLite 2 (database engine)
+### SQLite 2 (database engine)
 SQLite is a small C library that implements a self-contained, embeddable, zero-configuration SQL database engine.
 http://www.sqlite.org
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_autoit3.jpg)
 
-Autoit 3 (program language & compiler)
+### Autoit 3 (program language & compiler)
 AutoIt v3 is a freeware BASIC-like scripting language designed for automating the Windows GUI and general scripting. It uses a combination of simulated keystrokes, mouse movement and window/control manipulation in order to automate tasks in a way not possible or reliable with other languages (e.g. VBScript and SendKeys).
 http://www.autoitscript.com/autoit3/
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_npp.png)
 
-Notepad++ (script and text editing)
+### Notepad++ (script and text editing)
 Notepad++ is a free source code editor (and Notepad replacement), which supports several programming languages, running under the MS Windows environment.
 http://notepad-plus.sourceforge.net
 ***
@@ -43,7 +43,7 @@ Another great feature of MPlayer is the wide range of supported output drivers. 
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_hxd.jpg)
 
-HxD Hex editor (file editing)
+### HxD Hex editor (file editing)
 HxD is a carefully designed and fast hex editor which, additionally to raw disk editing and modifying of main memory (RAM), handles files of any size.
 The easy to use interface offers features such as searching and replacing, exporting, checksums/digests, insertion of byte patterns, a file shredder, concatenation or splitting of files, statistics and much more.
 https://mh-nexus.de/en/hxd/
