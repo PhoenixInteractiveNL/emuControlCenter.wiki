@@ -1,4 +1,4 @@
-### HowTo Debug ECC PHP code
+## HowTo Debug ECC PHP code
 ***
 You can debug ECC PHP code the following way:
 
