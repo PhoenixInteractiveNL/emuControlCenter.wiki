@@ -1,5 +1,5 @@
-SET DROPDOWN WITH DATABASE DATA (example 2 fields)
---------------------------------------------
+## SET DROPDOWN WITH DATABASE DATA (example 2 fields)
+***
 ### ADD DROPDOWN OPTIONS TO ECCCORE
 Edit file: ecc-system\ecccore.php, around line 490, add these arrays:
 
