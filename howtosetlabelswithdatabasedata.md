@@ -1,5 +1,5 @@
-SET LABELS WITH DATABASE DATA (example 3 fields)
---------------------------------------------
+## SET LABELS WITH DATABASE DATA (example 3 fields)
+***
 ### ADD TO GUI > 3 rows and 2 columns with items:
 
 Items:
