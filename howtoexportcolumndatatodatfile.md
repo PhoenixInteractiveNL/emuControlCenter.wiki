@@ -1,5 +1,5 @@
-EXPORT COLUMN DATA TO DAT FILE (example expand exported metadata)
---------------------------------------------
+## EXPORT COLUMN DATA TO DAT FILE (example expand exported metadata)
+***
 NOTES:
 Always start at the end of the DAT values to expand it's exported data, never use fields in the
 middle or so, or all older DATS are wrong and corrupt!
