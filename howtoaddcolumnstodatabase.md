@@ -1,5 +1,5 @@
-ADD COLUMNS TO DATABASE (example "mdata" table)
---------------------------------------------
+## ADD COLUMNS TO DATABASE (example "mdata" table)
+***
 NOTES:
 
 The ECC database version is based on ECC version and build.
