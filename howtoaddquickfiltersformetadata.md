@@ -1,5 +1,5 @@
-ADD QUICKFILTERS FOR METADATA (example 3 fields)
---------------------------------------------
+## ADD QUICKFILTERS FOR METADATA (example 3 fields)
+***
 ### ADD NEW FIELDS INTO ECC CORE
 
 Edit file: ecc-system\ecccore.php, around line 380, in the 'freeformSearchFields' array, add:
