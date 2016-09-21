@@ -1,5 +1,5 @@
-TEXTBOX WITH SEARCH BUTTON (example "database folder")
---------------------------------------------
+## TEXTBOX WITH SEARCH BUTTON (example "database folder")
+***
 ### ADD TO GUI > HBOX with 4 items:
 
 Items:
