@@ -1,5 +1,5 @@
-EXPORT DATABASE DATA TO DAT FILE (example expand exported metadata)
---------------------------------------------
+## EXPORT DATABASE DATA TO DAT FILE (example expand exported metadata)
+***
 ### DEFINE NEW LINE TERMINATOR
 
 Add lineterminator for new version, 4 extra fields are exported in ECC v1.20+
