@@ -1,3 +1,6 @@
+## Screenshots
+***
+
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_ecc_screenshot01.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_ecc_screenshot02.jpg)
