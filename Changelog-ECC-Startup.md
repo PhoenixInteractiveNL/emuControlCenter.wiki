@@ -1,4 +1,4 @@
-## Changelog eccstartup
+## Changelog ECC Startup
 ***
 v3.0.0.2
 - Using animated GIF instead of AVI for loading animations, you can make you own easily now! You can find instructions at emuControlCenter WIKI on GitHub.
