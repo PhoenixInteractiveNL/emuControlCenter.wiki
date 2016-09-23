@@ -1,5 +1,8 @@
 ## Changelog ECC 3D Gallery
 ***
+v1.2.0.1 (ECC v1.21)
+- Adjusted variable to fetch the proper websitelink from toolvariables.au3
+
 v1.2.0.0 (2014.04.23)
 - Fixed a bug in the scrollbox, the scrollbar did not appear.
 - Updated gallery's
