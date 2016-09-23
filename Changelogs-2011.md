@@ -1,5 +1,3 @@
-Changelogs 2011
-
 Version 1.11 (2012.02.18)
 
 - Fixed a bug where the IPC topmenu translation didn't work.
