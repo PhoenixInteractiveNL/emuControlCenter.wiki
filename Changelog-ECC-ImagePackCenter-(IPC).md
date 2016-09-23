@@ -1,4 +1,4 @@
-## Changelog imagepackcenter
+## Changelog ECC ImagePackCenter (IPC)
 ***
 v2.2.1.1 (2014.04.23)
 - Fixed a bug where IPC crashes if there was no imagefile extension.
