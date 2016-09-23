@@ -1,4 +1,7 @@
-Changelogs 2016
+## Changelogs 2016
+***
+
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_source_files.png)
 
 ECC v1.21 (2016-09-14)
 
@@ -74,8 +77,7 @@ ECC v1.21 (2016-09-14)
 - DAT files updates
   - Amiga Gamebase v1.6 to v2.0
 
-
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_10thyear.jpg)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_10thyear.jpg)
 
 Version 1.20 (2016.08.10) THE GITHUB RELEASE
 
