@@ -17,15 +17,15 @@ _- description_
 
 Edit file: ecc-system\manager\cDatFileExport.php, around line 175, ADD extra fields like:
 
-`  ".$v['perspective'].";".$v['visual'].";".$v['gameplay'].";".$v['description'].";#\r\n";`
+    ".$v['perspective'].";".$v['visual'].";".$v['gameplay'].";".$v['description'].";#\r\n";
 
 
 * ADD FIELDS TO CSV HEADER (first line of the file)
 
 around line 175 (fields dat header) , ADD extra fields at the end like:
 
-`  perspective;visual;gameplay;description#\r\n";`
+    perspective;visual;gameplay;description#\r\n";
 
 around line 315 (fields csv header) , ADD extra fields at the end like:
 
-`  perspective;visual;gameplay;description#\r\n";`
+    perspective;visual;gameplay;description#\r\n";
