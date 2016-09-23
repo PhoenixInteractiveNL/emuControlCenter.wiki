@@ -30,7 +30,6 @@ Edit file: ecc-system\ecc.php, around line 7840 (funtion: loadEccConfig), add:
 	$this->dropdownPerspective = $mngrValidator->getEccCoreKey('dropdownPerspective');
 	$this->dropdownVisual = $mngrValidator->getEccCoreKey('dropdownVisual');
 
-
 ### ADD TO GUI > 2 rows and 2 columns with items:
 
 * Static labels (left side)
@@ -83,68 +82,39 @@ Edit file: ecc-system\ecc.php, around line 930, add:
 
 Edit file: ecc-system\translations\[LANGUAGE]\i18n_meta.php, around line, at the end add these array's, add:
 
-`$i18n['dropdownVisual'] = array(`
+    $i18n['dropdownVisual'] = array(
+	'unknown' =>
+		"Onbekend",
+	'2D scrolling' =>
+		"2D scrollend",
+	'Cinematic camera' =>
+		"Cinematische camera",
+	'Fixed / Flip-screen' =>
+		"Vast / Flip-screen",
+	'Free-roaming camera' =>
+		"Vrije camera",
+	'Isometric' =>
+		"Isometrisch",
+    );
 
-	`'unknown' =>`
-
-		`"Onbekend",`
-
-	`'2D scrolling' =>`
-
-		`"2D scrollend",`
-
-	`'Cinematic camera' =>`
-
-		`"Cinematische camera",`
-
-	`'Fixed / Flip-screen' =>`
-
-		`"Vast / Flip-screen",`
-
-	`'Free-roaming camera' =>`
-
-		`"Vrije camera",`
-
-	`'Isometric' =>`
-
-		`"Isometrisch",`
-`);`
-
-`$i18n['dropdownPerspective'] = array(`
-
-	`'unknown' =>`
-
-		`"Onbekend",`
-
-	`'1st-person' =>`
-
-		`"1e persoon",`
-
-	`'3rd-person' =>`
-
-		`"3e Persoon",`
-
-	`'Behind view' =>`
-
-		`"Van achteren",`
-
-	`'Birds-eye view' =>`
-
-		`"Vogel-oog zicht",`
-
-	`'Side view' =>`
-
-		`"Vanaf de zijkant",`
-
-	`'Text-based / Spreadsheet' =>`
-
-		`"Tekst gebasseerd / Spreadsheet",`
-
-	`'Top-down' =>`
-
-		`"Van boven af",`
-
-`);`
+    $i18n['dropdownPerspective'] = array(
+	'unknown' =>
+		"Onbekend",
+	'1st-person' =>
+		"1e persoon",
+	'3rd-person' =>
+		"3e Persoon",
+	'Behind view' =>
+		"Van achteren",
+	'Birds-eye view' =>
+		"Vogel-oog zicht",
+	'Side view' =>
+		"Vanaf de zijkant",
+	'Text-based / Spreadsheet' =>
+		"Tekst gebaseerd / Spreadsheet",
+	'Top-down' =>
+		"Van boven af",
+    );
 
 ### UPDATE ROM PANEL (ON CHANGE)
 Edit file: ecc-system\ecc.php, around line 3070 (function: updateRomInfoPanel), add:
@@ -160,16 +130,14 @@ Edit file: ecc-system\ecc.php, around line 3070 (function: updateRomInfoPanel), 
 ### ADD COLUMN TO ROM METADATA CHECKSUM
 Edit file: ecc-system\manager\model\RomMeta.php, around line 130 ($checksumInclude array), add:
 
-`  'perspective',`
-
-`  'visual',`
+    'perspective',
+    'visual',
 
 ### GET METADATA FROM DATABASE
 around line 386 (function fillFromDatabase), add:
 
-`  $this->setPerspective($dbEntry['md_perspective']);`
-
-`  $this->setVisual($dbEntry['md_visual']);`
+    $this->setPerspective($dbEntry['md_perspective']);
+    $this->setVisual($dbEntry['md_visual']);
 
 ### STORE METADATA IN DATABASE
 around line 510 (function store), add:
@@ -190,9 +158,8 @@ around line 590 (function store), add:
 ### ADD NEW DATA TO SQL FIELDS
 Edit file: ecc-system\manager\cTreeviewData.php, around line 60 ($sqlFields), add:
 
-`  md.perspective as md_perspective,`
-
-`  md.visual as md_visual,`
+    md.perspective as md_perspective,
+    md.visual as md_visual,
 
 * Add new functions to get and store data
 
