@@ -1,9 +1,9 @@
 ## Changelog ECC Startup
 ***
-v3.0.0.2
+v3.0.0.2 (ECC v1.21)
 - Using animated GIF instead of AVI for loading animations, you can make you own easily now! You can find instructions at emuControlCenter WIKI on GitHub.
 
-v3.0.0.1
+v3.0.0.1 (ECC v1.21)
 - Minor GUI adjustement for removed checkbox.
 - Fixed unpacking DAT files with spaces in the filenames.
 
