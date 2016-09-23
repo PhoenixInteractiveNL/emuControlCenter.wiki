@@ -117,4 +117,3 @@ Version 1.11 (2012.02.18)
  - S22    : from mame v0.138 to v0.145
  - ZINC   : from mame v0.138 to v0.145
  - SVM    : v0.99.1.5 to v0.99.1.7 (Gruby)
-Created with the Personal Edition of HelpNDoc: Free EPub and documentation generator
