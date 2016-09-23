@@ -1,5 +1,8 @@
 ## Changelog ECC Update
 ***
+v1.2.0.1 (ECC v1.21)
+- Now fetching website link from toolvariables.au3
+
 v1.2.0.0 (2016.08.10)
 - Now using Github to download updates instead of ecc-update server.
 
