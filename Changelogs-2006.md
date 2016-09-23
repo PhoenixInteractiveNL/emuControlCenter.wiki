@@ -1,3 +1,5 @@
+## Changelogs 2006
+***
 Version 0.5.899 (2006.12.31)
 
 * ROMDB-GET now search for the selected ROM! (online website)
