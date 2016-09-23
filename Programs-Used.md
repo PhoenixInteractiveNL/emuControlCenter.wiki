@@ -1,3 +1,5 @@
+## Programs Used
+***
 We have used a variety of freeware programs to make the ECC possible!, here is a small list:
 ***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_logo_php.png)
