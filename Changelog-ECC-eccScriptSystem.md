@@ -1,4 +1,4 @@
-## Changelog eccscriptsystem
+## Changelog ECC eccScriptSystem
 ***
 v1.3.0.0 (2014.05.18)
 - Fixed Daemon tools mounting (option "scsi" added)
