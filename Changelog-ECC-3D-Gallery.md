@@ -1,4 +1,4 @@
-## Changelog 3dgallery
+## Changelog ECC 3D Gallery
 ***
 v1.2.0.0 (2014.04.23)
 - Fixed a bug in the scrollbox, the scrollbar did not appear.
