@@ -1,5 +1,3 @@
-Changelogs 2009
-
 Version 1.0.R1 (2009.11.20)
 
 - Added platforms:
