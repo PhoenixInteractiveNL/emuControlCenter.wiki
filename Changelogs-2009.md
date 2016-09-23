@@ -63,7 +63,7 @@ v2.3.3.6
  - PGM    : from MAME v0.135
  - S16    : from MAME v0.135
 
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_great_step.jpg)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_great_step.jpg)
 
 Version 1.0 (2009.10.11)  A GREAT STEP FORWARD!
 
