@@ -1,5 +1,4 @@
 ## Small History of emuControlCenter
-
 ***
 ### 2005
 Andreas Scheibel(DE) Starts developing ecc in late november 2005, using python as programming-language. This attempt was canceled in late december 2005.
