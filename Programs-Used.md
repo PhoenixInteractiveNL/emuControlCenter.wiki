@@ -56,3 +56,4 @@ HxD is a carefully designed and fast hex editor which, additionally to raw disk 
 The easy to use interface offers features such as searching and replacing, exporting, checksums/digests, insertion of byte patterns, a file shredder, concatenation or splitting of files, statistics and much more.
 
 [https://mh-nexus.de/en/hxd/](https://mh-nexus.de/en/hxd/)
+### Fart
