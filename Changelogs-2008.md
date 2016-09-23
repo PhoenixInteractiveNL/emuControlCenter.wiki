@@ -1080,4 +1080,3 @@ v1.3.0.1 (ECC v0.9.6.R1):
 - Fixed the checkboxes on the 'extra feature page' to handle ccorrect.
 - Altered some of the text being displayed on the 'extra feature page'.
 - Added the writing of the instal INI.
-Created with the Personal Edition of HelpNDoc: Full-featured EBook editor
