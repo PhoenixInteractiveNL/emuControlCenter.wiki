@@ -1,5 +1,3 @@
-## Links and Partners
-
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_logo_emumovies.png)
 
 http://emumovies.com/
