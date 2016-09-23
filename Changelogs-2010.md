@@ -152,4 +152,3 @@ Version 1.0.R2 (2010.02.25)
 - Thirdparty updates
  - Notepad++ v5.6.4
  - AutoIt v3.3.4.0
-Created with the Personal Edition of HelpNDoc: Produce Kindle eBooks easily
