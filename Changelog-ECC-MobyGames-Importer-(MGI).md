@@ -1,5 +1,9 @@
 ## Changelog ECC MobyGames Importer (MGI)
 ***
+v1.2.0.0 (ECC v1.21)
+- Added new fields to fill: Perspective, Visual
+- Description now in the META data location (instead of userdata)
+
 v1.1.0.2 (2014.05.25)
 - Fixed bug when searching for data where multiple files are packed within the same archive.
 - On manual search the filename will be put in the title field (when there is no META)
