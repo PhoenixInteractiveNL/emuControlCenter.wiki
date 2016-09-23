@@ -1,11 +1,11 @@
 ## GUI
-[**HowTo - Textbox with search button**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
+[_HowTo - Textbox with search button_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Textbox-with-search-button)
 
-[**HowTo - Set labels with database data**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosetlabelswithdatabasedata)
+[_HowTo - Set labels with database data_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Set-labels-with-database-data)
 
-[**HowTo - Add new dropdowns with options (MAIN GUI)**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddnewdropdownswithoptionsmaingui)
+[_HowTo - Add new dropdowns with options (MAIN GUI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-new-dropdowns-with-options-(MAIN-GUI))
 
-[**HowTo - Add quickfilters for metadata**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddquickfiltersformetadata)
+[_HowTo - Add quickfilters for metadata_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-quickfilters-for-metadata)
 ## DATABASE
 [**HowTo - Add columns to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddcolumnstodatabase)
 
