@@ -1,4 +1,4 @@
-## Changelog eccupdate
+## Changelog ECC Update
 ***
 v1.2.0.0 (2016.08.10)
 - Now using Github to download updates instead of ecc-update server.
