@@ -1,5 +1,9 @@
 ## Changelog ECC Tool Variables
 ***
+v1.0.0.8 (ECC v1.21)
+- Added new variables for eccdb, now reading ecc settings.
+- Fixed an issue where the database could not be found at the "default" location.
+
 v1.0.0.6 (2014.06.24)
 - Updated allround variables for EmuMovies downloader (EMD)
 
