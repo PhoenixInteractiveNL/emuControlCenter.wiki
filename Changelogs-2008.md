@@ -191,7 +191,7 @@ v1.2.0.1
 - 3rd party updates
  - Updated, Notepad++ v5.0.2
 
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_gears.jpg)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_gears.jpg)
 
 Version 0.9.8 (2008.07.20) ECC RESTRUCTURED!
 
@@ -530,7 +530,7 @@ v1.3.0.6 (ECC v0.9.7.R1):
  - Restructure ECC Images.
 - Default installfolder now point to the users profile.
 
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/ecc_header_small.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/ecc_header_small.png)
 
 Version 0.9.7 (2008.05.01) A NEW LOOK!
 
@@ -857,7 +857,7 @@ v2.2.0.4
 - 3rd party tool updates
  - Notepad++ v4.8.2
 
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_multios.jpg)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_multios.jpg)
 
 Version 0.9.6.R2 (2008.02.23) MULTI-OS READY
 
