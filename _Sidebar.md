@@ -28,7 +28,7 @@
 
 [**Programs used**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
-[**Links and Partners**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/linksandpartners)
+[**Links and Partners**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Links-and-Partners)
 ***
 ### Changelogs ECC
 [Changelogs 2016](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2016)
