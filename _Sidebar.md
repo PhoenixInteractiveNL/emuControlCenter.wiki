@@ -14,19 +14,19 @@
 [**Facebook**](https://www.facebook.com/emuControlCenter/)
 ***
 ### Wiki
-[_Screenshots_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/screenshots)
+[_Screenshots_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Screenshots)
 
-[_Notes_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
+[_Notes_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Notes)
 
-[_History_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/history)
+[_History_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/History)
 
-[_Keyboard shortcuts_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
+[_Keyboard shortcuts_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Keyboard-Shortcuts)
 
 [**Live! updates**](https://github.com/PhoenixInteractiveNL/ecc-updates)
 
-[_HowTo Code examples_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtocodeexamples)
+[_HowTo Code examples_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-HowTo-code-examples)
 
-[_Programs used_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
+[_Programs used_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Programs-Used)
 
 [_Links and Partners_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Links-and-Partners)
 ***
