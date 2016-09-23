@@ -1,13 +1,15 @@
-Version 1.0.0.3 (2014.03.28)
+## Changelog eccdiagnostics
+***
+v1.0.0.3 (2014.03.28)
 - Combined all global variables in the script eccToolVariables
 
-Version 1.0.0.2 (2012.11.19)
+v1.0.0.2 (2012.11.19)
 - Fixed scanning files to only scan files inside the ecc-core folder.
 
-Version 1.0.0.1 (2012.05.06)
+v1.0.0.1 (2012.05.06)
 - Fixed messagebox titles, now all consistend en right!
 - Improved ECC path fetching.
 - Adjusted for new ECC script adressing (without BAT file)
 
-Version 1.0.0.0 (2012.02.16)
+v1.0.0.0 (2012.02.16)
 - Initial release
