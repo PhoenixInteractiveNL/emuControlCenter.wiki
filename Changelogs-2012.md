@@ -300,4 +300,3 @@ Version 1.13 (2012.09.01)
    - Changed filename for 7zip usage due to 7zip update.
 
  - Updated 7zip to v9.28a
-Created with the Personal Edition of HelpNDoc: Free EPub producer
