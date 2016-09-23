@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/ecc_splashscreen_121.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/ecc_splashscreen_121.png)
 
 ### About
 Get the best multi-emulator frontend! - Manage roms for more than 190 gaming platforms with one tool!
@@ -6,9 +6,9 @@ Get the best multi-emulator frontend! - Manage roms for more than 190 gaming pla
 Easy and intuitive!
 emuControlCenter is build for people who want to play games quick 'n' easy, without searching to much, ECC supports images and previews them directy in the 'Resultview'. Also there is a 'ImageCenter' build-in for a fullsize preview!
 ***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_zip.png)
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_7zip.png)
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_logo_rar.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_logo_zip.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_logo_7zip.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_logo_rar.png)
 
 ZIP, 7-ZIP & RAR support
 It's possible to load and parse roms even when they are archived with ZIP / 7-Zip / RAR. emuControlCenter can get the checksums directly without unpacking compressed files. It's also possible to parse one or more ROMs from a single ZIP / 7-ZIP / RAR-File!
