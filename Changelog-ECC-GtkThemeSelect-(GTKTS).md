@@ -1,4 +1,4 @@
-## Changelog gtkthemeselect
+## Changelog ECC GtkThemeSelect (GTKTS)
 ***
 v1.0.0.3 (2014.03.28)
 - Combined all global variables in the script eccToolVariables
