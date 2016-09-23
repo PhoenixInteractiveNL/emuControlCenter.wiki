@@ -49,7 +49,7 @@
 
 [_ECC eccScriptSystem_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccScriptSystem)
 
-[_ECC DATFile Updater (DFU)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-DATFile-Updater-(DFU))
+[_ECC DATFile Updater (DFU)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-DATFileUpdater-(DFU))
 
 [_ECC GtkThemeSelect (GTKTS)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-GtkThemeSelect-(GTKTS))
 
