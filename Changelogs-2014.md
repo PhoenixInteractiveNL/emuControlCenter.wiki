@@ -1,6 +1,3 @@
-## Changelogs 2014
-***
-
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/ecc_splashscreen_116.png)
 
 Version 1.16 (2014.06.24) SUMMER 2014 RELEASE
