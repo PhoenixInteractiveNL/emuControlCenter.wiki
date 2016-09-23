@@ -77,7 +77,9 @@ ECC v1.21 (2016-09-14)
 - DAT files updates
   - Amiga Gamebase v1.6 to v2.0
 
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_10thyear.jpg)
+***
+
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/ecc_splashscreen_120.png)
 
 Version 1.20 (2016.08.10) THE GITHUB RELEASE
 
@@ -154,4 +156,3 @@ limitations and improve it further with the rest of the world ;-)
  - S18    : v0.159 to v0.176 (mame)
  - S22    : v0.159 to v0.176 (mame)
  - ZINC   : v0.159 to v0.176 (mame)
-Created with the Personal Edition of HelpNDoc: Full-featured EBook editor
