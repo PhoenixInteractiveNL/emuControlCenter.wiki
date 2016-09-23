@@ -8,4 +8,4 @@ This will output a file called: 'datutil.dat', that will be in the old style CLR
 
 Example of datutil in action, converting an MAME 0.130 XML DAT:
 
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_datutil_screen.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_datutil_screen.png)
