@@ -15,10 +15,10 @@
 
 [_HowTo - DUMP and EXTRACT data from database_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-DUMP-and-EXTRACT-data-from-database)
 ## MULTIMEDIA
-[**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
+[_HowTo - Loader animations_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Loader-animations)
 ## CODE
-[**Misc - Save INI data from ecc.php**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtosaveinidatafromeccphp)
+[_Misc - Save INI data from ecc.php_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Misc---Save-INI-data-from-ecc.php)
 ## DATFILE
-[**HowTo - Convert XML to CLR MAME datfile**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoconvertxmltoclrmamedatfile)
+[_HowTo - Convert XML to CLR MAME datfile_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Convert-XML-to-CLR-MAME-datfile)
 ## DEBUG
-[**Debug ECC PHP code**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtodebugeccphpcode)
+[_Debug ECC PHP code_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Debug-ECC-PHP-code)
