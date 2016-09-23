@@ -1,5 +1,3 @@
-Changelogs 2013
-
 Version 1.15 (2013.12.08)
 
 - Added new platforms:
