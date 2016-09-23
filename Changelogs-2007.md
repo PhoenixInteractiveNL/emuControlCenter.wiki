@@ -1,6 +1,6 @@
 Changelogs 2007
 
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/img_misc_100plus_platform.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_100plus_platform.png)
 
 Version 0.9.6 (2007.12.14) 100+ PLATFORM SUPPORT
 
