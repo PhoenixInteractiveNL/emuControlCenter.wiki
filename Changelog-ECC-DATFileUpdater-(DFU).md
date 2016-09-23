@@ -1,4 +1,4 @@
-## Changelog ECC DATFile Updater (DFU)
+## Changelog ECC DATFileUpdater (DFU)
 ***
 v1.3.0.0 (2016.08.10)
 - Added a feature to unpack 7z files DAT files once on first start due to Github filesize limit.
