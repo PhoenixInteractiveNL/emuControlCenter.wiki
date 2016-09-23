@@ -421,4 +421,3 @@ v2.3.2.0
  - Updated, Notepad++ v5.1.4
  - Updated, 7-Zip v4.64
  - Updated, Autoit v3.3.0.0
-Created with the Personal Edition of HelpNDoc: Easily create PDF Help documents
