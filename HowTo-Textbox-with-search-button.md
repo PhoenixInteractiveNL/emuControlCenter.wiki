@@ -21,7 +21,7 @@ ADD a PNG "ecc_config_database.png" to the path "ecc-themes\default\icon".
 
 Edit file: cGuiPopConfig, around line 752, add:
 
-$this->DatabaseFolderImage->set_from_file(FACTORY::get('manager/GuiTheme')->getThemeFolder('icon/ecc_config_database.png'));
+    $this->DatabaseFolderImage->set_from_file(FACTORY::get('manager/GuiTheme')- >getThemeFolder('icon/ecc_config_database.png'));
 
 ### CONFIG LABEL LANGUAGE (example NL)
 * ADD label translation section in the i18n
@@ -82,17 +82,10 @@ Edit file: ecc-system\manager\cGuiPopConfig.php, around line 140, ADD:
 Edit file: ecc-system\manager\cGuiPopConfig.php, around line 1500, ADD:
 
     public function DatabaseFolderSelect() {
-
     $oOs = FACTORY::get('manager/Os');
-
     $path = realpath($this->DatabaseFolderTextbox->get_text());
-
     $title = I18N::get('popupConfig', 'dialogDatabaseFolder');
-
     $path_new = $oOs->openChooseFolderDialog($path, $title, false);
-
     $path_new = $oOs->eccSetRelativeDir($path_new);
-
     if ($path_new) $this->DatabaseFolderTextbox->set_text($path_new);
-
     }
