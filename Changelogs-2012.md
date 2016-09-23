@@ -1,4 +1,4 @@
-Changelogs 2012
+img_misc_6thyear.jpg
 
 Version 1.14 (2012.12.29) 6TH YEAR ANNIVERSARY!
 
