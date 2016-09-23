@@ -1,4 +1,4 @@
-## General ECC colors
+### General ECC colors
 ***
 * Default theme
   - Foreground color: 4B90B7
