@@ -1,4 +1,4 @@
-## Changelog iccimageinject
+## Changelog ECC ICC ImageInject
 ***
 v1.1.0.8 (2014.03.28)
 - Combined all global variables in the script eccToolVariables
