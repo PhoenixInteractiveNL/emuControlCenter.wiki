@@ -10,7 +10,11 @@
   - Foreground color: A573ED
   - Background color: C0A6E5
 
-- loading.io settings - default
+***
+## Loading.io
+[loading.io](loading.io)
+
+- settings - default
   - pixels	: 24
   - color	: #4B90B7
   - count	: 10
@@ -22,14 +26,14 @@
   - bk color	: B9CBE0
   - color schema: Custom
 
-- loading.io settings - facebook
+- settings - facebook
   - pixels	: 24
   - color	: #4B90B7
   - speed(s)	: .8
   - bk color	: B9CBE0
   - color schema: Custom
 
-- loading.io settings - spin
+- settings - spin
   - pixels	: 24
   - color	: #4B90B7
   - radius	: 8
@@ -39,14 +43,18 @@
   - bk color	: B9CBE0
   - color schema: Custom
 
-- loading.io settings - cube
+- settings - cube
   - pixels	: 24
   - color	: #4B90B7
   - speed(s)	: .8
   - bk color	: B9CBE0
   - color schema: Custom
 
-- chimply.com - ring
+***
+## chimply.com
+[chimply.com](chimply.com)
+
+- ring
   - color	: #4B90B7
   - bk color	: #B9CBE0
   - width	: 24
