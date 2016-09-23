@@ -1,6 +1,3 @@
-## Keyboard shortcuts
-
-***
 ### Gamelist shortcuts
 Return, Start game
 
