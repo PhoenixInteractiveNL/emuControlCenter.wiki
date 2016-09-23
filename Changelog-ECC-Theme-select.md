@@ -59,4 +59,4 @@ v1.0.0.1 (2007.01.12)
 - Fixed the 'more notes' icon on the button.
 
 v1.0.0.0 (2007.01.11)
--Initial release
+- Initial release
