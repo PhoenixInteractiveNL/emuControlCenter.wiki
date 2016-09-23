@@ -76,10 +76,10 @@
 [_ECC Tool Variables_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Tool-Variables)
 ***
 ### Changelogs Tool/Script (DISCONTINUED)
-[_eccLive!_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecclive)
+[_eccLive!_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccLive!)
 
-[_eccLive! upd_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccliveupd)
+[_eccLive! upd_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccLive!-upd)
 
-[_ECC Bugreport_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccbugreport)
+[_ECC Bugreport_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Bugreport)
 
-[_ECC Theme select_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthemeselect)
+[_ECC Theme select_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Theme-select)
