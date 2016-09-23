@@ -223,4 +223,3 @@ Version 1.16 (2014.06.24) SUMMER 2014 RELEASE
  - S18    : v0.152 to v0.153 (mame)
  - S22    : v0.152 to v0.153 (mame)
  - ZINC   : v0.152 to v0.153 (mame)
-Created with the Personal Edition of HelpNDoc: Full-featured Help generator
