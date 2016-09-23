@@ -14,72 +14,72 @@
 [**Facebook**](https://www.facebook.com/emuControlCenter/)
 ***
 ### Wiki
-[**Screenshots**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/screenshots)
+[_Screenshots_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/screenshots)
 
-[**Notes**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
+[_Notes_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/notes)
 
-[**History**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/history)
+[_History_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/history)
 
-[**Keyboard shortcuts**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
+[_Keyboard shortcuts_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/keyboardshortcuts)
 
 [**Live! updates**](https://github.com/PhoenixInteractiveNL/ecc-updates)
 
-[**HowTo Code examples**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtocodeexamples)
+[_HowTo Code examples_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtocodeexamples)
 
-[**Programs used**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
+[_Programs used_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/programsused)
 
-[**Links and Partners**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Links-and-Partners)
+[_Links and Partners_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Links-and-Partners)
 ***
 ### Changelogs ECC
-[Changelogs 2016](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2016)
-[Changelogs 2014](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2014)
-[Changelogs 2013](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2013)
-[Changelogs 2012](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2012)
-[Changelogs 2011](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2011)
-[Changelogs 2010](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2010)
-[Changelogs 2009](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2009)
-[Changelogs 2008](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2008)
-[Changelogs 2007](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2007)
-[Changelogs 2006](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
+[_Changelogs 2016_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2016)
+[_Changelogs 2014_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2014)
+[_Changelogs 2013_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2013)
+[_Changelogs 2012_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2012)
+[_Changelogs 2011_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2011)
+[_Changelogs 2010_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2010)
+[_Changelogs 2009_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2009)
+[_Changelogs 2008_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2008)
+[_Changelogs 2007_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2007)
+[_Changelogs 2006_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
 ***
 ### Changelogs Tool/Script
-[ECC Startup](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccstartup)
+[_ECC Startup_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccstartup)
 
-[ECC Update](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccupdate)
+[_ECC Update_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccupdate)
 
-[ECC eccScriptSystem](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccscriptsystem)
+[_ECC eccScriptSystem_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccscriptsystem)
 
-[ECC DATFile Updater (DFU)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-datfileupdater)
+[_ECC DATFile Updater (DFU)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-datfileupdater)
 
-[ECC GtkThemeSelect (GTKTS)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-gtkthemeselect)
+[_ECC GtkThemeSelect (GTKTS)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-gtkthemeselect)
 
-[ECC ImagePackCenter (IPC)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-imagepackcenter)
+[_ECC ImagePackCenter (IPC)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-imagepackcenter)
 
-[ECC eccDiagnostics](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccdiagnostics)
+[_ECC eccDiagnostics_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccdiagnostics)
 
-[ECC 3D Gallery](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-3dgallery)
+[_ECC 3D Gallery_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-3dgallery)
 
-[ECC ICC ImageInject](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-iccimageinject)
+[_ECC ICC ImageInject_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-iccimageinject)
 
-[ECC Kameleon Code System](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-kameleoncodesystem)
+[_ECC Kameleon Code System_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-kameleoncodesystem)
 
-[ECC eccCreateStartmenuShortcuts](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecccreatestartmenushortcuts)
+[_ECC eccCreateStartmenuShortcuts_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecccreatestartmenushortcuts)
 
-[ECC eccThirdPartyConfig](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthirdpartyconfig)
+[_ECC eccThirdPartyConfig_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthirdpartyconfig)
 
-[ECC eccVideoPlayer](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccvideoplayer)
+[_ECC eccVideoPlayer_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccvideoplayer)
 
-[ECC emuMoviesDownloader (EMD)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-emumoviesdownloader)
+[_ECC emuMoviesDownloader (EMD)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-emumoviesdownloader)
 
-[ECC MobyGames Importer (MGI)](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-mobygamesimporter)
+[_ECC MobyGames Importer (MGI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-mobygamesimporter)
 
-[ECC Tool Variables](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecctoolvariables)
+[_ECC Tool Variables_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecctoolvariables)
 ***
 ### Changelogs Tool/Script (DISCONTINUED)
-[eccLive!](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecclive)
+[_eccLive!_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecclive)
 
-[eccLive! upd](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccliveupd)
+[_eccLive! upd_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccliveupd)
 
-[ECC Bugreport](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccbugreport)
+[_ECC Bugreport_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccbugreport)
 
-[ECC Theme select](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthemeselect)
+[_ECC Theme select_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthemeselect)
