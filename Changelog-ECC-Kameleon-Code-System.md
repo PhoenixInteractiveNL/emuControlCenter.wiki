@@ -1,4 +1,4 @@
-## Changelog kameleoncodesystem
+## Changelog ECC Kameleon Code System
 ***
 v1.0.0.2 (2014.03.28)
 - Combined all global variables in the script eccToolVariables
