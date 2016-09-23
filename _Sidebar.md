@@ -43,15 +43,15 @@
 [_Changelogs 2006_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelogs-2006)
 ***
 ### Changelogs Tool/Script
-[_ECC Startup_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccstartup)
+[_ECC Startup_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Startup)
 
-[_ECC Update_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccupdate)
+[_ECC Update_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Update)
 
-[_ECC eccScriptSystem_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccscriptsystem)
+[_ECC eccScriptSystem_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccScriptSystem)
 
-[_ECC DATFile Updater (DFU)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-datfileupdater)
+[_ECC DATFile Updater (DFU)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-DATFile-Updater-(DFU))
 
-[_ECC GtkThemeSelect (GTKTS)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-gtkthemeselect)
+[_ECC GtkThemeSelect (GTKTS)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-GtkThemeSelect-(GTKTS))
 
 [_ECC ImagePackCenter (IPC)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-imagepackcenter)
 
