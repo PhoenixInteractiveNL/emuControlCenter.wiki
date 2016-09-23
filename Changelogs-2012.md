@@ -1,3 +1,5 @@
+## Changelogs 2012
+***
 ![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_6thyear.jpg)
 
 Version 1.14 (2012.12.29) 6TH YEAR ANNIVERSARY!
