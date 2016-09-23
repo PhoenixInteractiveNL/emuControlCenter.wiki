@@ -1402,4 +1402,3 @@ Version 0.5.9 (2007.01.01)
 ** Now all platforms supported by ecc will be accepted
 ** Limit length of filename for non breaking divs.
 ** Update statistics (platfom, categories)
-Created with the Personal Edition of HelpNDoc: Easily create CHM Help documents
