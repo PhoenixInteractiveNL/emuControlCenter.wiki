@@ -1,5 +1,5 @@
 ### emuControlCenter
-[**Home**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
+[_Home_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
 
 [**Forum**](http://eccforum.phoenixinteractive.nl)
 ***
