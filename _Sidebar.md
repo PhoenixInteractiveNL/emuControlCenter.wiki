@@ -53,27 +53,27 @@
 
 [_ECC GtkThemeSelect (GTKTS)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-GtkThemeSelect-(GTKTS))
 
-[_ECC ImagePackCenter (IPC)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-imagepackcenter)
+[_ECC ImagePackCenter (IPC)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-ImagePackCenter-(IPC))
 
-[_ECC eccDiagnostics_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccdiagnostics)
+[_ECC eccDiagnostics_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccDiagnostics)
 
-[_ECC 3D Gallery_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-3dgallery)
+[_ECC 3D Gallery_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-3D-Gallery)
 
-[_ECC ICC ImageInject_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-iccimageinject)
+[_ECC ICC ImageInject_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-ICC-ImageInject)
 
-[_ECC Kameleon Code System_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-kameleoncodesystem)
+[_ECC Kameleon Code System_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Kameleon-Code-System)
 
-[_ECC eccCreateStartmenuShortcuts_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecccreatestartmenushortcuts)
+[_ECC eccCreateStartmenuShortcuts_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccCreateStartmenuShortcuts)
 
-[_ECC eccThirdPartyConfig_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccthirdpartyconfig)
+[_ECC eccThirdPartyConfig_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccThirdPartyConfig)
 
-[_ECC eccVideoPlayer_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-eccvideoplayer)
+[_ECC eccVideoPlayer_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccVideoPlayer)
 
-[_ECC emuMoviesDownloader (EMD)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-emumoviesdownloader)
+[_ECC emuMoviesDownloader (EMD)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-emuMoviesDownloader-(EMD))
 
-[_ECC MobyGames Importer (MGI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-mobygamesimporter)
+[_ECC MobyGames Importer (MGI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-MobyGames-Importer-(MGI))
 
-[_ECC Tool Variables_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecctoolvariables)
+[_ECC Tool Variables_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Tool-Variables)
 ***
 ### Changelogs Tool/Script (DISCONTINUED)
 [_eccLive!_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ecclive)
