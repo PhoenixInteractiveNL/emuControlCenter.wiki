@@ -1,4 +1,3 @@
-*** ECC HowTo code examples
 ## GUI
 [**HowTo - Textbox with search button**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtotextboxwithsearchbutton)
 
