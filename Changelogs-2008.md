@@ -1,5 +1,3 @@
-Changelogs 2008
-
 Version 0.9.8.R2 (2008.12.02)
 
 - Added platforms:
