@@ -1,5 +1,8 @@
 ## Changelog ECC eccCreateStartmenuShortcuts
 ***
+v1.0.0.4 (ECC v1.21)
+- Now fetching website link from toolvariables.au3
+
 v1.0.0.3 (2014.03.28)
 - Combined all global variables in the script eccToolVariables
 - Changed URL's to form MINE.NU to .NL (due to changing webadres)
