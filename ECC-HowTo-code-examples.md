@@ -7,13 +7,13 @@
 
 [_HowTo - Add quickfilters for metadata_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-quickfilters-for-metadata)
 ## DATABASE
-[**HowTo - Add columns to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoaddcolumnstodatabase)
+[_HowTo - Add columns to database_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-columns-to-database)
 
-[**HowTo - Export column data to DAT file**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoexportcolumndatatodatfile)
+[_HowTo - Export column data to DAT file_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Export-column-data-to-DAT-file)
 
-[**HowTo - Import DAT file data to database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoimportdatfiledatatodatabase)
+[_HowTo - Import DAT file data to database_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Import-DAT-file-data-to-database)
 
-[**HowTo - DUMP and EXTRACT data from database**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtodumpandextractdatafromthedatabase)
+[_HowTo - DUMP and EXTRACT data from database_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-DUMP-and-EXTRACT-data-from-database)
 ## MULTIMEDIA
 [**HowTo - Loader animations**](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/howtoloaderanimations)
 ## CODE
