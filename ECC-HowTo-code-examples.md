@@ -8,6 +8,8 @@
 [_HowTo - Add new dropdowns with options (MAIN GUI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-new-dropdowns-with-options-(MAIN-GUI))
 
 [_HowTo - Add quickfilters for metadata_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-quickfilters-for-metadata)
+
+[_HowTo - Add checkbox to GUI and save data_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-checkbox-to-GUI-and-save-data)
 ## DATABASE
 [_HowTo - Add columns to database_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-columns-to-database)
 
