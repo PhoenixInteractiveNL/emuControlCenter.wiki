@@ -8,13 +8,21 @@ image: startConfJoyEmulatorImage
 
 label: startConfJoyEmulatorLabel
 
+Add an image in the theme folder, PNG icon 24x24:
+
+    ecc-themes\default\icon\ecc_config_joystick.png
+
+### EDIT: ecc-system\translations\[LANGUAGE]\i18n_popupConfig.php
+
+Add translation for Label checkbox (example: Dutch)
+
+	/* 1.21 */		
+	'startConfJoyEmulatorLabel' =>	
+	"Start Joystick emulator bij het opstarten",
+
 ### EDIT: ecc-system\manager\cGuiPopConfig.php
 
-* Add an image in the theme folder
-
-PNG icon 24x24: ecc-themes\default\icon\ecc_config_joystick.png
-
-* Configure image, around line 280, add:
+Configure image, around line 280, add:
 
     $this->startConfJoyEmulatorImage->set_from_file(FACTORY::get('manager/GuiTheme')->getThemeFolder('icon/ecc_config_joystick.png'));
 
