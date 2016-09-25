@@ -2,6 +2,8 @@
 [_Home_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki)
 
 [**Forum**](http://eccforum.phoenixinteractive.nl)
+
+[![Donate](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_donate_paypal.png)](http://paypal.me/phoenixinteractive)
 ***
 ### Downloads
 [**Latest developement version**](https://phoenixinteractivenl.github.io/emuControlCenter/)
