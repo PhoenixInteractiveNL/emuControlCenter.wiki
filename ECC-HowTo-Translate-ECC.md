@@ -27,6 +27,7 @@ The `encoding_destination` setting needs your country charset, so you may want t
 7) When errors are found, you can find these in the PHP LOG file `error.log` in your ECC root folder.
 
 You can ZIP your language folder and upload it to the [**ECC Forum**](http://eccforum.phoenixinteractive.nl/viewforum.php?f=21) or
+
 E-Mail @ `phoenixinteractive -at- hotmail -dot- com`
 
 If you have any questions....feel free to ask on our forum!
