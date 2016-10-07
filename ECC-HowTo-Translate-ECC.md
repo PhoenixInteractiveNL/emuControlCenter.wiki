@@ -23,6 +23,6 @@ translation_format.png
 
 6) After all is done you can select your language in the config from ECC (ecc will restart)
 
-7) When errors are found you can find these in the PHP LOG file 'error.log' in your ECC root folder.
+7) When errors are found, you can find these in the PHP LOG file `error.log` in your ECC root folder.
 
 If you have any questions....feel free to ask on our forum!
