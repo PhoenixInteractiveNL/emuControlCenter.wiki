@@ -3,7 +3,7 @@
 
 Here is a small tutorial about how to add languages to emuControlCenter:
 
-1) [_Determine your country abbreviation_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-WiKi-country-abbreviation)
+1) [_Determine your country abbreviation_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-wiki-country-abbreviation)
 
 2) Create a folder named with your country abbreviation in `ecc-system\transations` (use lowercase letters)
 
