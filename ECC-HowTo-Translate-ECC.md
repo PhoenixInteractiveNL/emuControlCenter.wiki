@@ -10,17 +10,18 @@ Here is a small tutorial about how to add languages to emuControlCenter:
 3) Copy the contents from the `en` folder to your country folder.
 
 4) To let your translations correctly shown in ECC there is a file `charset.ini` in your country folder, you can edit it with notepad, now you'll see 2 settings:
-- encoding_source
-- encoding_destination
+
+    encoding_source
+    encoding_destination
 
 The `encoding_source` setting is mostly for 99% of the translations set to "UTF-8" (you can leave this unchanged)
+
 The `encoding_destination` setting needs your country charset, so you may want to change that, here's a [_Charset list_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-wiki-charset-list)
 
 5) After that you can edit and translate all PHP & INI files in the language folder, please try out in what format you should save your translation, this can be UTF-8 or ANSI, some language need to be saved in UTF-8 and other in ANSI to work correctly:
 translation_format.png
 
 6) After all is done you can select your language in the config from ECC (ecc will restart)
-
 
 7) When errors are found you can find these in the PHP LOG file 'error.log' in your ECC root folder.
 
