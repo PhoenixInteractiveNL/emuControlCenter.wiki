@@ -1,5 +1,6 @@
 ## ECC HowTo Translate ECC
 ***
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_languages_globe.jpg)
 
 Here is a small tutorial about how to add languages to emuControlCenter:
 
