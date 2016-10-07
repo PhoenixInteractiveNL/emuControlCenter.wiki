@@ -31,6 +31,8 @@
 [_Links and Partners_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Links-and-Partners)
 ***
 ### HowTo Tutorials
+[_HowTo Translate ECC_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-HowTo-Translate-ECC)
+
 [_HowTo Code examples_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-HowTo-code-examples)
 
 [_HowTo DATfile examples_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-HowTo-DATfile-examples)
