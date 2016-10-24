@@ -10,7 +10,7 @@
 
 [**Tagged releases**](https://github.com/PhoenixInteractiveNL/emuControlCenter/releases)
 
-[**Emulators (EDC)**](https://github.com/PhoenixInteractiveNL/edc-masterhook/tree/master/downloadhooks#emulator-listing)
+[**Emulators (EDC)**](https://github.com/PhoenixInteractiveNL/edc-masterhook/wiki)
 
 [**ECC DAT Files**](https://github.com/PhoenixInteractiveNL/ecc-datfiles)
 ***
