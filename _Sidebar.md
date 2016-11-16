@@ -3,6 +3,8 @@
 
 [**Forum**](http://eccforum.phoenixinteractive.nl)
 
+[_Contact_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/ECC-Contact)
+
 [![Donate](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_misc_donate_paypal.png)](http://paypal.me/phoenixinteractive)
 ***
 ### Downloads
