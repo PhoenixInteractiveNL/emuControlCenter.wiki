@@ -22,6 +22,8 @@
 [_HowTo - Loader animations_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Loader-animations)
 ## CODE
 [_Misc - Save INI data from ecc.php_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Misc-Save-INI-data-from-ecc.php)
+
+[_Misc - Generate unique CRC32 (CID) string_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Generate_unique_CRC32_(CID)_string.php)
 ## DATFILE
 [_HowTo - Convert XML to CLR MAME datfile_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Convert-XML-to-CLR-MAME-datfile)
 ## DEBUG
