@@ -6,7 +6,7 @@ Usage:
 
 Example:
 
-    "datutil.exe -G cps3.c -o cps3.dat -f cmp mame.dat"
+    datutil.exe -G cps3.c -o cps3.dat -f cmp mame.dat
 
 a file called cps3.dat has been made, this DAT contains all DAT information for "Capcom Play System 3"".
 
