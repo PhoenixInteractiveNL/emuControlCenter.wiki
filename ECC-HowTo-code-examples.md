@@ -24,7 +24,5 @@
 [_Misc - Save INI data from ecc.php_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Misc-Save-INI-data-from-ecc.php)
 
 [_Misc - Generate unique CRC32 (CID) string_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Generate-unique-CRC32-(CID)-string)
-## DATFILE
-[_HowTo - Convert XML to CLR MAME datfile_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Convert-XML-to-CLR-MAME-datfile)
 ## DEBUG
 [_Debug ECC PHP code_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Debug-ECC-PHP-code)
