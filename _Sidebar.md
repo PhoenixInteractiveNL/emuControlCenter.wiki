@@ -60,11 +60,11 @@
 
 [_ECC eccScriptSystem_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccScriptSystem)
 
-[_ECC DATFile Updater (DFU)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-DATFileUpdater-(DFU))
+[_ECC DATFile Updater (DFU)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-DATFileUpdater)
 
-[_ECC GtkThemeSelect (GTKTS)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-GtkThemeSelect-(GTKTS))
+[_ECC GtkThemeSelect (GTKTS)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-GtkThemeSelect)
 
-[_ECC ImagePackCenter (IPC)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-ImagePackCenter-(IPC))
+[_ECC ImagePackCenter (IPC)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-ImagePackCenter)
 
 [_ECC eccDiagnostics_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccDiagnostics)
 
@@ -80,9 +80,9 @@
 
 [_ECC eccVideoPlayer_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-eccVideoPlayer)
 
-[_ECC emuMoviesDownloader (EMD)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-emuMoviesDownloader-(EMD))
+[_ECC emuMoviesDownloader (EMD)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-emuMoviesDownloader)
 
-[_ECC MobyGames Importer (MGI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-MobyGames-Importer-(MGI))
+[_ECC MobyGames Importer (MGI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-MobyGames-Importer)
 
 [_ECC Tool Variables_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Changelog-ECC-Tool-Variables)
 ***

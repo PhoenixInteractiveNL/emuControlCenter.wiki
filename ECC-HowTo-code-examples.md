@@ -5,7 +5,7 @@
 
 [_HowTo - Set labels with database data_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Set-labels-with-database-data)
 
-[_HowTo - Add new dropdowns with options (MAIN GUI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-new-dropdowns-with-options-(MAIN-GUI))
+[_HowTo - Add new dropdowns with options (MAIN GUI)_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-new-dropdowns-with-options-in-MAIN-GUI)
 
 [_HowTo - Add quickfilters for metadata_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/HowTo-Add-quickfilters-for-metadata)
 
@@ -23,6 +23,6 @@
 ## CODE
 [_Misc - Save INI data from ecc.php_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Misc-Save-INI-data-from-ecc.php)
 
-[_Misc - Generate unique CRC32 (CID) string_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Generate-unique-CRC32-(CID)-string)
+[_Misc - Generate unique CRC32 (CID) string_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Generate-unique-CRC32-CID-string)
 ## DEBUG
 [_Debug ECC PHP code_](https://github.com/PhoenixInteractiveNL/emuControlCenter/wiki/Debug-ECC-PHP-code)
