@@ -50,6 +50,15 @@
   - bk color	: B9CBE0
   - color schema: Custom
 
+- settings - flickr
+  - pixels	: 24
+  - color 1	: #4B90B7
+  - color 2	: #6eaee7
+  - radius	: 25
+  - speed(s)	: 1
+  - bk color	: #ffffff
+  - transparent	: yes
+
 ***
 ## chimply.com
 [chimply.com](chimply.com)
