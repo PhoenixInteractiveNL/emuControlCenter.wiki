@@ -66,7 +66,7 @@ Thanks for translating to:
 
 [DE] Blackering / [EN] ECC & Phoenix / [ES] Jarlaxe / [FR] Cyrille / [GR] Alkis30 / [HU] Gruby & Delirious / [JP] Yoshi Matsu / [NL] Sebastiaan Ebeltjes (Phoenix) / [PT] Namnam / [RU] ALLiGaToR
 ***
-![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_update icon.png)
+![](https://raw.githubusercontent.com/wiki/PhoenixInteractiveNL/emuControlCenter/images/img_update_icon.png)
 
 Live! updates
 With eccUpdate you can update ECC directly to the most recent version, these updates include fixes/updates/additions.
